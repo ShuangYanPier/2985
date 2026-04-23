@@ -1,0 +1,1009 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.13.12 on win32)" generated="2026-04-22T08:13:15.632707" rpa="false" schemaversion="5">
+<suite id="s1" name="Testcases" source="D:\AI\solo_coder\2611\2611\testcases">
+<suite id="s1-s1" name="Network Security Tests" source="D:\AI\solo_coder\2611\2611\testcases\network_security_tests.robot">
+<test id="s1-s1-t1" name="SEC-003_开放端口和服务检测" line="12">
+<kw name="开放端口和服务检测" owner="keywords">
+<kw name="Check Open Ports And Services" owner="NetworkSecurityLibrary">
+<msg time="2026-04-22T08:13:16.236380" level="FAIL">TestFailedError: 测试用例 [SEC-003 - 开放端口和服务检测] 失败
+风险等级: High
+发现的问题:
+  - 高危端口 135 正在监听
+  - 高危端口 445 正在监听
+  - 高危端口 139 正在监听
+建议:
+  - 检查端口 135 的暴露情况
+  - 检查端口 445 的暴露情况
+  - 检查端口 139 的暴露情况
+详细信息:
+  - 发现的监听端口数量: 35
+</msg>
+<var>${result}</var>
+<status status="FAIL" start="2026-04-22T08:13:15.797739" elapsed="0.439570">TestFailedError: 测试用例 [SEC-003 - 开放端口和服务检测] 失败
+风险等级: High
+发现的问题:
+  - 高危端口 135 正在监听
+  - 高危端口 445 正在监听
+  - 高危端口 139 正在监听
+建议:
+  - 检查端口 135 的暴露情况
+  - 检查端口 445 的暴露情况
+  - 检查端口 139 的暴露情况
+详细信息:
+  - 发现的监听端口数量: 35
+</status>
+</kw>
+<return>
+<value>${result}</value>
+<status status="NOT RUN" start="2026-04-22T08:13:16.237386" elapsed="0.000018"/>
+</return>
+<var>${result}</var>
+<tag>SEC-003</tag>
+<tag>网络安全</tag>
+<tag>高优先级</tag>
+<doc>检测系统开放的监听端口，重点检查高危端口</doc>
+<status status="FAIL" start="2026-04-22T08:13:15.797438" elapsed="0.440048">TestFailedError: 测试用例 [SEC-003 - 开放端口和服务检测] 失败
+风险等级: High
+发现的问题:
+  - 高危端口 135 正在监听
+  - 高危端口 445 正在监听
+  - 高危端口 139 正在监听
+建议:
+  - 检查端口 135 的暴露情况
+  - 检查端口 445 的暴露情况
+  - 检查端口 139 的暴露情况
+详细信息:
+  - 发现的监听端口数量: 35
+</status>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<arg>${result}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="NOT RUN" start="2026-04-22T08:13:16.237709" elapsed="0.000018"/>
+</kw>
+<kw name="获取测试结果详细信息" owner="keywords">
+<var>${details}</var>
+<arg>${result}</arg>
+<doc>返回测试结果的详细信息字符串</doc>
+<status status="NOT RUN" start="2026-04-22T08:13:16.237942" elapsed="0.000020"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<arg>${details}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="NOT RUN" start="2026-04-22T08:13:16.238070" elapsed="0.000011"/>
+</kw>
+<doc>检测系统开放端口和服务
+
+前置条件: 系统正常运行
+
+测试步骤:
+1. 扫描系统所有监听端口
+2. 识别每个端口对应的服务
+3. 评估是否存在不必要的开放端口
+
+预期结果:
+- 仅开放必要的网络端口
+- 所有开放端口的服务均为已知且必要的
+- 未发现高危服务（如Telnet、FTP等）开放</doc>
+<tag>SEC-003</tag>
+<tag>网络安全</tag>
+<tag>高</tag>
+<tag>高优先级</tag>
+<status status="FAIL" start="2026-04-22T08:13:15.796567" elapsed="0.441641">TestFailedError: 测试用例 [SEC-003 - 开放端口和服务检测] 失败
+风险等级: High
+发现的问题:
+  - 高危端口 135 正在监听
+  - 高危端口 445 正在监听
+  - 高危端口 139 正在监听
+建议:
+  - 检查端口 135 的暴露情况
+  - 检查端口 445 的暴露情况
+  - 检查端口 139 的暴露情况
+详细信息:
+  - 发现的监听端口数量: 35
+</status>
+</test>
+<test id="s1-s1-t2" name="SEC-005_SMB文件共享安全检测" line="32">
+<kw name="SMB文件共享安全检测" owner="keywords">
+<kw name="Check Smb File Share Security" owner="NetworkSecurityLibrary">
+<msg time="2026-04-22T08:13:17.463107" level="FAIL">TestFailedError: 测试用例 [SEC-005 - SMB文件共享安全检测] 失败
+风险等级: Medium
+发现的问题:
+  - SMB端口已开放 (139/445)
+建议:
+  - 检查SMB共享安全配置
+详细信息:
+  - SMB端口监听数量: 3
+  - 共享文件夹数量: 4
+</msg>
+<var>${result}</var>
+<status status="FAIL" start="2026-04-22T08:13:16.239316" elapsed="1.224339">TestFailedError: 测试用例 [SEC-005 - SMB文件共享安全检测] 失败
+风险等级: Medium
+发现的问题:
+  - SMB端口已开放 (139/445)
+建议:
+  - 检查SMB共享安全配置
+详细信息:
+  - SMB端口监听数量: 3
+  - 共享文件夹数量: 4
+</status>
+</kw>
+<return>
+<value>${result}</value>
+<status status="NOT RUN" start="2026-04-22T08:13:17.463720" elapsed="0.000019"/>
+</return>
+<var>${result}</var>
+<tag>SEC-005</tag>
+<tag>数据安全</tag>
+<tag>高优先级</tag>
+<doc>检测SMB端口和文件共享配置</doc>
+<status status="FAIL" start="2026-04-22T08:13:16.239162" elapsed="1.224646">TestFailedError: 测试用例 [SEC-005 - SMB文件共享安全检测] 失败
+风险等级: Medium
+发现的问题:
+  - SMB端口已开放 (139/445)
+建议:
+  - 检查SMB共享安全配置
+详细信息:
+  - SMB端口监听数量: 3
+  - 共享文件夹数量: 4
+</status>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<arg>${result}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="NOT RUN" start="2026-04-22T08:13:17.464007" elapsed="0.000015"/>
+</kw>
+<kw name="获取测试结果详细信息" owner="keywords">
+<var>${details}</var>
+<arg>${result}</arg>
+<doc>返回测试结果的详细信息字符串</doc>
+<status status="NOT RUN" start="2026-04-22T08:13:17.464320" elapsed="0.000020"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<arg>${details}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="NOT RUN" start="2026-04-22T08:13:17.464553" elapsed="0.000011"/>
+</kw>
+<doc>检测SMB文件共享安全
+
+前置条件: 系统正常运行，具备管理员权限
+
+测试步骤:
+1. 检查系统是否开放SMB端口（139、445）
+2. 列出所有共享文件夹
+3. 检查共享文件夹的权限配置
+4. 验证SMB协议版本
+
+预期结果:
+- 如非必要，SMB端口不应对外暴露
+- 共享文件夹权限配置合理
+- 使用SMB 3.0及以上版本
+- 未发现敏感文件夹共享给所有人</doc>
+<tag>SEC-005</tag>
+<tag>数据安全</tag>
+<tag>高</tag>
+<tag>高优先级</tag>
+<status status="FAIL" start="2026-04-22T08:13:16.238516" elapsed="1.226256">TestFailedError: 测试用例 [SEC-005 - SMB文件共享安全检测] 失败
+风险等级: Medium
+发现的问题:
+  - SMB端口已开放 (139/445)
+建议:
+  - 检查SMB共享安全配置
+详细信息:
+  - SMB端口监听数量: 3
+  - 共享文件夹数量: 4
+</status>
+</test>
+<test id="s1-s1-t3" name="SEC-007_网络连接安全检测" line="54">
+<kw name="网络连接安全检测" owner="keywords">
+<kw name="Check Network Connection Security" owner="NetworkSecurityLibrary">
+<msg time="2026-04-22T08:13:18.910107" level="INFO">${result} = {'case_id': 'SEC-007', 'case_name': '网络连接安全检测', 'category': '网络安全', 'priority': '中', 'severity': '中', 'status': 'Pass', 'details': ['网络配置文件数量: 1', 'DNS设置已检查'], 'findings': [], 'risk_level': 'Low', 're...</msg>
+<var>${result}</var>
+<status status="PASS" start="2026-04-22T08:13:17.465885" elapsed="1.444258"/>
+</kw>
+<return>
+<value>${result}</value>
+<status status="PASS" start="2026-04-22T08:13:18.910187" elapsed="0.000032"/>
+</return>
+<msg time="2026-04-22T08:13:18.910319" level="INFO">${result} = {'case_id': 'SEC-007', 'case_name': '网络连接安全检测', 'category': '网络安全', 'priority': '中', 'severity': '中', 'status': 'Pass', 'details': ['网络配置文件数量: 1', 'DNS设置已检查'], 'findings': [], 'risk_level': 'Low', 're...</msg>
+<var>${result}</var>
+<tag>SEC-007</tag>
+<tag>中优先级</tag>
+<tag>网络安全</tag>
+<doc>检测网络连接类型和DNS配置</doc>
+<status status="PASS" start="2026-04-22T08:13:17.465748" elapsed="1.444585"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-04-22T08:13:18.910905" level="INFO">{'case_id': 'SEC-007', 'case_name': '网络连接安全检测', 'category': '网络安全', 'priority': '中', 'severity': '中', 'status': 'Pass', 'details': ['网络配置文件数量: 1', 'DNS设置已检查'], 'findings': [], 'risk_level': 'Low', 'recommendations': []}</msg>
+<arg>${result}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-04-22T08:13:18.910677" elapsed="0.000259"/>
+</kw>
+<kw name="获取测试结果详细信息" owner="keywords">
+<kw name="Catenate" owner="BuiltIn">
+<msg time="2026-04-22T08:13:18.911523" level="INFO">${details} = 测试用例ID: SEC-007
+测试用例名称: 网络连接安全检测
+测试状态: Pass
+风险等级: Low
+详细信息:
+网络配置文件数量: 1
+DNS设置已检查</msg>
+<var>${details}</var>
+<arg>SEPARATOR=\n</arg>
+<arg>测试用例ID: ${result}[case_id]</arg>
+<arg>测试用例名称: ${result}[case_name]</arg>
+<arg>测试状态: ${result}[status]</arg>
+<arg>风险等级: ${result}[risk_level]</arg>
+<arg>详细信息:</arg>
+<arg>@{result}[details]</arg>
+<doc>Catenates the given items together and returns the resulted string.</doc>
+<status status="PASS" start="2026-04-22T08:13:18.911276" elapsed="0.000284"/>
+</kw>
+<return>
+<value>${details}</value>
+<status status="PASS" start="2026-04-22T08:13:18.911596" elapsed="0.000021"/>
+</return>
+<msg time="2026-04-22T08:13:18.911682" level="INFO">${details} = 测试用例ID: SEC-007
+测试用例名称: 网络连接安全检测
+测试状态: Pass
+风险等级: Low
+详细信息:
+网络配置文件数量: 1
+DNS设置已检查</msg>
+<var>${details}</var>
+<arg>${result}</arg>
+<doc>返回测试结果的详细信息字符串</doc>
+<status status="PASS" start="2026-04-22T08:13:18.911091" elapsed="0.000604"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-04-22T08:13:18.912059" level="INFO">测试用例ID: SEC-007
+测试用例名称: 网络连接安全检测
+测试状态: Pass
+风险等级: Low
+详细信息:
+网络配置文件数量: 1
+DNS设置已检查</msg>
+<arg>${details}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-04-22T08:13:18.911897" elapsed="0.000191"/>
+</kw>
+<doc>检测网络连接安全
+
+前置条件: 系统正常运行，已连接网络
+
+测试步骤:
+1. 检查当前网络连接类型（专用/公用）
+2. 验证DNS服务器配置
+3. 检查是否存在可疑的网络连接
+
+预期结果:
+- 家庭/工作网络使用专用网络配置
+- DNS服务器配置合理（非恶意DNS）
+- 未发现可疑的外部连接</doc>
+<tag>SEC-007</tag>
+<tag>中</tag>
+<tag>中优先级</tag>
+<tag>网络安全</tag>
+<status status="PASS" start="2026-04-22T08:13:17.465223" elapsed="1.447078"/>
+</test>
+<doc>Windows系统安全测试套件 - 网络安全相关测试
+包含开放端口检测、SMB共享安全、网络连接安全等测试用例
+
+测试类别: 网络安全
+测试环境: 本地Windows系统</doc>
+<status status="FAIL" start="2026-04-22T08:13:15.749353" elapsed="3.163313"/>
+</suite>
+<suite id="s1-s2" name="System Security Tests" source="D:\AI\solo_coder\2611\2611\testcases\system_security_tests.robot">
+<test id="s1-s2-t1" name="SEC-001_系统补丁更新状态检测" line="12">
+<kw name="系统补丁更新状态检测" owner="keywords">
+<kw name="Check System Patch Update Status" owner="SystemSecurityLibrary">
+<msg time="2026-04-22T08:13:20.354103" level="FAIL">TestFailedError: 测试用例 [SEC-001 - 系统补丁更新状态检测] 失败
+风险等级: High
+发现的问题:
+  - Windows Update服务未运行
+  - 近期安装的补丁较少，系统可能已过时
+建议:
+  - 启动Windows Update服务并设置为自动启动
+  - 检查Windows Update配置
+详细信息:
+  - 已安装的补丁数量: 4
+  - 最近90天安装的补丁数量: 0
+  - Windows Update服务状态: Stopped
+</msg>
+<var>${result}</var>
+<status status="FAIL" start="2026-04-22T08:13:18.917040" elapsed="1.437888">TestFailedError: 测试用例 [SEC-001 - 系统补丁更新状态检测] 失败
+风险等级: High
+发现的问题:
+  - Windows Update服务未运行
+  - 近期安装的补丁较少，系统可能已过时
+建议:
+  - 启动Windows Update服务并设置为自动启动
+  - 检查Windows Update配置
+详细信息:
+  - 已安装的补丁数量: 4
+  - 最近90天安装的补丁数量: 0
+  - Windows Update服务状态: Stopped
+</status>
+</kw>
+<return>
+<value>${result}</value>
+<status status="NOT RUN" start="2026-04-22T08:13:20.354996" elapsed="0.000016"/>
+</return>
+<var>${result}</var>
+<tag>SEC-001</tag>
+<tag>系统安全</tag>
+<tag>高优先级</tag>
+<doc>检测系统补丁更新状态，包括已安装补丁数量和Windows Update服务状态</doc>
+<status status="FAIL" start="2026-04-22T08:13:18.916915" elapsed="1.438165">TestFailedError: 测试用例 [SEC-001 - 系统补丁更新状态检测] 失败
+风险等级: High
+发现的问题:
+  - Windows Update服务未运行
+  - 近期安装的补丁较少，系统可能已过时
+建议:
+  - 启动Windows Update服务并设置为自动启动
+  - 检查Windows Update配置
+详细信息:
+  - 已安装的补丁数量: 4
+  - 最近90天安装的补丁数量: 0
+  - Windows Update服务状态: Stopped
+</status>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<arg>${result}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="NOT RUN" start="2026-04-22T08:13:20.355321" elapsed="0.000019"/>
+</kw>
+<kw name="获取测试结果详细信息" owner="keywords">
+<var>${details}</var>
+<arg>${result}</arg>
+<doc>返回测试结果的详细信息字符串</doc>
+<status status="NOT RUN" start="2026-04-22T08:13:20.355523" elapsed="0.000018"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<arg>${details}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="NOT RUN" start="2026-04-22T08:13:20.355646" elapsed="0.000013"/>
+</kw>
+<doc>检测系统补丁更新状态
+
+前置条件: 系统正常运行，具备管理员权限
+
+测试步骤:
+1. 查看系统已安装的补丁列表
+2. 检查是否安装了最新的安全更新
+3. 验证Windows Update服务状态
+
+预期结果:
+- 系统已安装所有关键安全更新
+- Windows Update服务处于运行状态
+- 最近的安全更新安装时间不超过30天</doc>
+<tag>SEC-001</tag>
+<tag>严重</tag>
+<tag>系统安全</tag>
+<tag>高优先级</tag>
+<status status="FAIL" start="2026-04-22T08:13:18.916339" elapsed="1.439451">TestFailedError: 测试用例 [SEC-001 - 系统补丁更新状态检测] 失败
+风险等级: High
+发现的问题:
+  - Windows Update服务未运行
+  - 近期安装的补丁较少，系统可能已过时
+建议:
+  - 启动Windows Update服务并设置为自动启动
+  - 检查Windows Update配置
+详细信息:
+  - 已安装的补丁数量: 4
+  - 最近90天安装的补丁数量: 0
+  - Windows Update服务状态: Stopped
+</status>
+</test>
+<test id="s1-s2-t2" name="SEC-002_Windows防火墙配置检测" line="32">
+<kw name="Windows防火墙配置检测" owner="keywords">
+<kw name="Check Windows Firewall Configuration" owner="SystemSecurityLibrary">
+<msg time="2026-04-22T08:13:21.124261" level="INFO">${result} = {'case_id': 'SEC-002', 'case_name': 'Windows防火墙配置检测', 'category': '网络安全', 'priority': '高', 'severity': '高', 'status': 'Pass', 'details': ['Windows防火墙服务状态: Running', '防火墙配置文件已检查'], 'findings': [], 'ris...</msg>
+<var>${result}</var>
+<status status="PASS" start="2026-04-22T08:13:20.356790" elapsed="0.767504"/>
+</kw>
+<return>
+<value>${result}</value>
+<status status="PASS" start="2026-04-22T08:13:21.124339" elapsed="0.000028"/>
+</return>
+<msg time="2026-04-22T08:13:21.124453" level="INFO">${result} = {'case_id': 'SEC-002', 'case_name': 'Windows防火墙配置检测', 'category': '网络安全', 'priority': '高', 'severity': '高', 'status': 'Pass', 'details': ['Windows防火墙服务状态: Running', '防火墙配置文件已检查'], 'findings': [], 'ris...</msg>
+<var>${result}</var>
+<tag>SEC-002</tag>
+<tag>网络安全</tag>
+<tag>高优先级</tag>
+<doc>检测Windows防火墙服务状态和配置</doc>
+<status status="PASS" start="2026-04-22T08:13:20.356664" elapsed="0.767878"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-04-22T08:13:21.125029" level="INFO">{'case_id': 'SEC-002', 'case_name': 'Windows防火墙配置检测', 'category': '网络安全', 'priority': '高', 'severity': '高', 'status': 'Pass', 'details': ['Windows防火墙服务状态: Running', '防火墙配置文件已检查'], 'findings': [], 'risk_level': 'Low', 'recommendations': []}</msg>
+<arg>${result}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-04-22T08:13:21.124802" elapsed="0.000260"/>
+</kw>
+<kw name="获取测试结果详细信息" owner="keywords">
+<kw name="Catenate" owner="BuiltIn">
+<msg time="2026-04-22T08:13:21.125663" level="INFO">${details} = 测试用例ID: SEC-002
+测试用例名称: Windows防火墙配置检测
+测试状态: Pass
+风险等级: Low
+详细信息:
+Windows防火墙服务状态: Running
+防火墙配置文件已检查</msg>
+<var>${details}</var>
+<arg>SEPARATOR=\n</arg>
+<arg>测试用例ID: ${result}[case_id]</arg>
+<arg>测试用例名称: ${result}[case_name]</arg>
+<arg>测试状态: ${result}[status]</arg>
+<arg>风险等级: ${result}[risk_level]</arg>
+<arg>详细信息:</arg>
+<arg>@{result}[details]</arg>
+<doc>Catenates the given items together and returns the resulted string.</doc>
+<status status="PASS" start="2026-04-22T08:13:21.125409" elapsed="0.000271"/>
+</kw>
+<return>
+<value>${details}</value>
+<status status="PASS" start="2026-04-22T08:13:21.125722" elapsed="0.000021"/>
+</return>
+<msg time="2026-04-22T08:13:21.125799" level="INFO">${details} = 测试用例ID: SEC-002
+测试用例名称: Windows防火墙配置检测
+测试状态: Pass
+风险等级: Low
+详细信息:
+Windows防火墙服务状态: Running
+防火墙配置文件已检查</msg>
+<var>${details}</var>
+<arg>${result}</arg>
+<doc>返回测试结果的详细信息字符串</doc>
+<status status="PASS" start="2026-04-22T08:13:21.125234" elapsed="0.000577"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-04-22T08:13:21.126039" level="INFO">测试用例ID: SEC-002
+测试用例名称: Windows防火墙配置检测
+测试状态: Pass
+风险等级: Low
+详细信息:
+Windows防火墙服务状态: Running
+防火墙配置文件已检查</msg>
+<arg>${details}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-04-22T08:13:21.125922" elapsed="0.000139"/>
+</kw>
+<doc>检测Windows防火墙配置
+
+前置条件: 系统正常运行，具备管理员权限
+
+测试步骤:
+1. 检查Windows防火墙服务状态
+2. 验证各网络配置文件（域、专用、公用）的防火墙状态
+3. 检查防火墙规则配置
+
+预期结果:
+- Windows防火墙服务处于运行状态
+- 所有网络配置文件的防火墙均已启用
+- 未发现过于宽松的防火墙规则</doc>
+<tag>SEC-002</tag>
+<tag>网络安全</tag>
+<tag>高</tag>
+<tag>高优先级</tag>
+<status status="PASS" start="2026-04-22T08:13:20.356194" elapsed="0.770021"/>
+</test>
+<test id="s1-s2-t3" name="SEC-006_自动更新配置检测" line="52">
+<kw name="自动更新配置检测" owner="keywords">
+<kw name="Check Automatic Update Configuration" owner="SystemSecurityLibrary">
+<msg time="2026-04-22T08:13:27.537730" level="INFO">${result} = {'case_id': 'SEC-006', 'case_name': '自动更新配置检测', 'category': '系统安全', 'priority': '中', 'severity': '中', 'status': 'Pass', 'details': ['Windows Update设置已检查'], 'findings': [], 'risk_level': 'Low', 'recomm...</msg>
+<var>${result}</var>
+<status status="PASS" start="2026-04-22T08:13:21.127056" elapsed="6.410707"/>
+</kw>
+<return>
+<value>${result}</value>
+<status status="PASS" start="2026-04-22T08:13:27.537807" elapsed="0.000029"/>
+</return>
+<msg time="2026-04-22T08:13:27.537917" level="INFO">${result} = {'case_id': 'SEC-006', 'case_name': '自动更新配置检测', 'category': '系统安全', 'priority': '中', 'severity': '中', 'status': 'Pass', 'details': ['Windows Update设置已检查'], 'findings': [], 'risk_level': 'Low', 'recomm...</msg>
+<var>${result}</var>
+<tag>SEC-006</tag>
+<tag>中优先级</tag>
+<tag>系统安全</tag>
+<doc>检测Windows自动更新配置</doc>
+<status status="PASS" start="2026-04-22T08:13:21.126938" elapsed="6.410993"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-04-22T08:13:27.538399" level="INFO">{'case_id': 'SEC-006', 'case_name': '自动更新配置检测', 'category': '系统安全', 'priority': '中', 'severity': '中', 'status': 'Pass', 'details': ['Windows Update设置已检查'], 'findings': [], 'risk_level': 'Low', 'recommendations': []}</msg>
+<arg>${result}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-04-22T08:13:27.538189" elapsed="0.000240"/>
+</kw>
+<kw name="获取测试结果详细信息" owner="keywords">
+<kw name="Catenate" owner="BuiltIn">
+<msg time="2026-04-22T08:13:27.538902" level="INFO">${details} = 测试用例ID: SEC-006
+测试用例名称: 自动更新配置检测
+测试状态: Pass
+风险等级: Low
+详细信息:
+Windows Update设置已检查</msg>
+<var>${details}</var>
+<arg>SEPARATOR=\n</arg>
+<arg>测试用例ID: ${result}[case_id]</arg>
+<arg>测试用例名称: ${result}[case_name]</arg>
+<arg>测试状态: ${result}[status]</arg>
+<arg>风险等级: ${result}[risk_level]</arg>
+<arg>详细信息:</arg>
+<arg>@{result}[details]</arg>
+<doc>Catenates the given items together and returns the resulted string.</doc>
+<status status="PASS" start="2026-04-22T08:13:27.538704" elapsed="0.000211"/>
+</kw>
+<return>
+<value>${details}</value>
+<status status="PASS" start="2026-04-22T08:13:27.538945" elapsed="0.000016"/>
+</return>
+<msg time="2026-04-22T08:13:27.539010" level="INFO">${details} = 测试用例ID: SEC-006
+测试用例名称: 自动更新配置检测
+测试状态: Pass
+风险等级: Low
+详细信息:
+Windows Update设置已检查</msg>
+<var>${details}</var>
+<arg>${result}</arg>
+<doc>返回测试结果的详细信息字符串</doc>
+<status status="PASS" start="2026-04-22T08:13:27.538568" elapsed="0.000453"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-04-22T08:13:27.539204" level="INFO">测试用例ID: SEC-006
+测试用例名称: 自动更新配置检测
+测试状态: Pass
+风险等级: Low
+详细信息:
+Windows Update设置已检查</msg>
+<arg>${details}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-04-22T08:13:27.539102" elapsed="0.000122"/>
+</kw>
+<doc>检测Windows自动更新配置
+
+前置条件: 系统正常运行
+
+测试步骤:
+1. 检查Windows自动更新配置
+2. 验证更新下载和安装设置
+3. 检查是否配置了延迟更新
+
+预期结果:
+- 自动更新已启用
+- 更新设置为自动下载并安装
+- 未配置过长的延迟更新</doc>
+<tag>SEC-006</tag>
+<tag>中</tag>
+<tag>中优先级</tag>
+<tag>系统安全</tag>
+<status status="PASS" start="2026-04-22T08:13:21.126431" elapsed="6.412867"/>
+</test>
+<test id="s1-s2-t4" name="SEC-010_基于虚拟化的安全性检测" line="72">
+<kw name="基于虚拟化的安全性检测" owner="keywords">
+<kw name="Check Virtualization Based Security" owner="SystemSecurityLibrary">
+<msg time="2026-04-22T08:13:34.208723" level="INFO">${result} = {'case_id': 'SEC-010', 'case_name': '基于虚拟化的安全性(VBS)检测', 'category': '系统安全', 'priority': '中', 'severity': '中', 'status': 'Pass', 'details': ['VBS设置已检查', '安全启动检查需要管理员权限'], 'findings': [], 'risk_level': ...</msg>
+<var>${result}</var>
+<status status="PASS" start="2026-04-22T08:13:27.540553" elapsed="6.668202"/>
+</kw>
+<return>
+<value>${result}</value>
+<status status="PASS" start="2026-04-22T08:13:34.208799" elapsed="0.000028"/>
+</return>
+<msg time="2026-04-22T08:13:34.208907" level="INFO">${result} = {'case_id': 'SEC-010', 'case_name': '基于虚拟化的安全性(VBS)检测', 'category': '系统安全', 'priority': '中', 'severity': '中', 'status': 'Pass', 'details': ['VBS设置已检查', '安全启动检查需要管理员权限'], 'findings': [], 'risk_level': ...</msg>
+<var>${result}</var>
+<tag>SEC-010</tag>
+<tag>中优先级</tag>
+<tag>系统安全</tag>
+<doc>检测VBS和安全启动状态</doc>
+<status status="PASS" start="2026-04-22T08:13:27.540385" elapsed="6.668586"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-04-22T08:13:34.209431" level="INFO">{'case_id': 'SEC-010', 'case_name': '基于虚拟化的安全性(VBS)检测', 'category': '系统安全', 'priority': '中', 'severity': '中', 'status': 'Pass', 'details': ['VBS设置已检查', '安全启动检查需要管理员权限'], 'findings': [], 'risk_level': 'Low', 'recommendations': []}</msg>
+<arg>${result}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-04-22T08:13:34.209229" elapsed="0.000230"/>
+</kw>
+<kw name="获取测试结果详细信息" owner="keywords">
+<kw name="Catenate" owner="BuiltIn">
+<msg time="2026-04-22T08:13:34.210009" level="INFO">${details} = 测试用例ID: SEC-010
+测试用例名称: 基于虚拟化的安全性(VBS)检测
+测试状态: Pass
+风险等级: Low
+详细信息:
+VBS设置已检查
+安全启动检查需要管理员权限</msg>
+<var>${details}</var>
+<arg>SEPARATOR=\n</arg>
+<arg>测试用例ID: ${result}[case_id]</arg>
+<arg>测试用例名称: ${result}[case_name]</arg>
+<arg>测试状态: ${result}[status]</arg>
+<arg>风险等级: ${result}[risk_level]</arg>
+<arg>详细信息:</arg>
+<arg>@{result}[details]</arg>
+<doc>Catenates the given items together and returns the resulted string.</doc>
+<status status="PASS" start="2026-04-22T08:13:34.209775" elapsed="0.000250"/>
+</kw>
+<return>
+<value>${details}</value>
+<status status="PASS" start="2026-04-22T08:13:34.210060" elapsed="0.000019"/>
+</return>
+<msg time="2026-04-22T08:13:34.210135" level="INFO">${details} = 测试用例ID: SEC-010
+测试用例名称: 基于虚拟化的安全性(VBS)检测
+测试状态: Pass
+风险等级: Low
+详细信息:
+VBS设置已检查
+安全启动检查需要管理员权限</msg>
+<var>${details}</var>
+<arg>${result}</arg>
+<doc>返回测试结果的详细信息字符串</doc>
+<status status="PASS" start="2026-04-22T08:13:34.209618" elapsed="0.000529"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-04-22T08:13:34.210392" level="INFO">测试用例ID: SEC-010
+测试用例名称: 基于虚拟化的安全性(VBS)检测
+测试状态: Pass
+风险等级: Low
+详细信息:
+VBS设置已检查
+安全启动检查需要管理员权限</msg>
+<arg>${details}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-04-22T08:13:34.210279" elapsed="0.000135"/>
+</kw>
+<doc>检测基于虚拟化的安全性(VBS)
+
+前置条件: 系统为Windows 10/11，支持虚拟化
+
+测试步骤:
+1. 检查基于虚拟化的安全性状态
+2. 验证内存完整性（HVCI）状态
+3. 检查安全启动状态
+
+预期结果:
+- 基于虚拟化的安全性已启用
+- 内存完整性（HVCI）已启用
+- 安全启动已启用并配置正确</doc>
+<tag>SEC-010</tag>
+<tag>中</tag>
+<tag>中优先级</tag>
+<tag>系统安全</tag>
+<status status="PASS" start="2026-04-22T08:13:27.539659" elapsed="6.670841"/>
+</test>
+<doc>Windows系统安全测试套件 - 系统安全相关测试
+包含系统补丁更新、自动更新配置、虚拟化安全等测试用例
+
+测试类别: 系统安全
+测试环境: 本地Windows系统</doc>
+<status status="FAIL" start="2026-04-22T08:13:18.913557" elapsed="15.297301"/>
+</suite>
+<suite id="s1-s3" name="User App Security Tests" source="D:\AI\solo_coder\2611\2611\testcases\user_app_security_tests.robot">
+<test id="s1-s3-t1" name="SEC-004_用户账户安全检测" line="12">
+<kw name="用户账户安全检测" owner="keywords">
+<kw name="Check User Account Security" owner="UserAccountLibrary">
+<msg time="2026-04-22T08:13:35.058764" level="INFO">${result} = {'case_id': 'SEC-004', 'case_name': '用户账户安全检测', 'category': '身份认证', 'priority': '高', 'severity': '高', 'status': 'Pass', 'details': ['本地用户数量: 5', '已禁用用户数量: 4', '管理员组成员数量: 2'], 'findings': [], 'risk_lev...</msg>
+<var>${result}</var>
+<status status="PASS" start="2026-04-22T08:13:34.215276" elapsed="0.843521"/>
+</kw>
+<return>
+<value>${result}</value>
+<status status="PASS" start="2026-04-22T08:13:35.058841" elapsed="0.000032"/>
+</return>
+<msg time="2026-04-22T08:13:35.058957" level="INFO">${result} = {'case_id': 'SEC-004', 'case_name': '用户账户安全检测', 'category': '身份认证', 'priority': '高', 'severity': '高', 'status': 'Pass', 'details': ['本地用户数量: 5', '已禁用用户数量: 4', '管理员组成员数量: 2'], 'findings': [], 'risk_lev...</msg>
+<var>${result}</var>
+<tag>SEC-004</tag>
+<tag>身份认证</tag>
+<tag>高优先级</tag>
+<doc>检测本地用户账户安全，包括来宾账户状态和管理员账户数量</doc>
+<status status="PASS" start="2026-04-22T08:13:34.215163" elapsed="0.843807"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-04-22T08:13:35.059332" level="INFO">{'case_id': 'SEC-004', 'case_name': '用户账户安全检测', 'category': '身份认证', 'priority': '高', 'severity': '高', 'status': 'Pass', 'details': ['本地用户数量: 5', '已禁用用户数量: 4', '管理员组成员数量: 2'], 'findings': [], 'risk_level': 'Low', 'recommendations': []}</msg>
+<arg>${result}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-04-22T08:13:35.059145" elapsed="0.000216"/>
+</kw>
+<kw name="获取测试结果详细信息" owner="keywords">
+<kw name="Catenate" owner="BuiltIn">
+<msg time="2026-04-22T08:13:35.059943" level="INFO">${details} = 测试用例ID: SEC-004
+测试用例名称: 用户账户安全检测
+测试状态: Pass
+风险等级: Low
+详细信息:
+本地用户数量: 5
+已禁用用户数量: 4
+管理员组成员数量: 2</msg>
+<var>${details}</var>
+<arg>SEPARATOR=\n</arg>
+<arg>测试用例ID: ${result}[case_id]</arg>
+<arg>测试用例名称: ${result}[case_name]</arg>
+<arg>测试状态: ${result}[status]</arg>
+<arg>风险等级: ${result}[risk_level]</arg>
+<arg>详细信息:</arg>
+<arg>@{result}[details]</arg>
+<doc>Catenates the given items together and returns the resulted string.</doc>
+<status status="PASS" start="2026-04-22T08:13:35.059708" elapsed="0.000251"/>
+</kw>
+<return>
+<value>${details}</value>
+<status status="PASS" start="2026-04-22T08:13:35.059994" elapsed="0.000016"/>
+</return>
+<msg time="2026-04-22T08:13:35.060064" level="INFO">${details} = 测试用例ID: SEC-004
+测试用例名称: 用户账户安全检测
+测试状态: Pass
+风险等级: Low
+详细信息:
+本地用户数量: 5
+已禁用用户数量: 4
+管理员组成员数量: 2</msg>
+<var>${details}</var>
+<arg>${result}</arg>
+<doc>返回测试结果的详细信息字符串</doc>
+<status status="PASS" start="2026-04-22T08:13:35.059539" elapsed="0.000539"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-04-22T08:13:35.060342" level="INFO">测试用例ID: SEC-004
+测试用例名称: 用户账户安全检测
+测试状态: Pass
+风险等级: Low
+详细信息:
+本地用户数量: 5
+已禁用用户数量: 4
+管理员组成员数量: 2</msg>
+<arg>${details}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-04-22T08:13:35.060226" elapsed="0.000138"/>
+</kw>
+<doc>检测用户账户安全
+
+前置条件: 系统正常运行，具备管理员权限
+
+测试步骤:
+1. 列出所有本地用户账户
+2. 检查是否存在禁用或过期账户
+3. 验证管理员账户数量和状态
+4. 检查是否存在弱密码策略
+
+预期结果:
+- 仅存在必要的用户账户
+- 管理员账户数量合理（1-2个）
+- 来宾账户已禁用
+- 密码策略已配置（最小长度、复杂度要求等）</doc>
+<tag>SEC-004</tag>
+<tag>身份认证</tag>
+<tag>高</tag>
+<tag>高优先级</tag>
+<status status="PASS" start="2026-04-22T08:13:34.214669" elapsed="0.845784"/>
+</test>
+<test id="s1-s3-t2" name="SEC-008_浏览器安全设置检测" line="34">
+<kw name="浏览器安全设置检测" owner="keywords">
+<kw name="Check Browser Security Settings" owner="BrowserSecurityLibrary">
+<msg time="2026-04-22T08:13:35.447622" level="INFO">${result} = {'case_id': 'SEC-008', 'case_name': '浏览器安全设置检测', 'category': '应用安全', 'priority': '中', 'severity': '中', 'status': 'Pass', 'details': ['默认浏览器: ChromeHTML.7RGWLYIM5LTCEAY2EGGTYXUMUQ', '浏览器设置已检查', '注意: 建议...</msg>
+<var>${result}</var>
+<status status="PASS" start="2026-04-22T08:13:35.061389" elapsed="0.386271"/>
+</kw>
+<return>
+<value>${result}</value>
+<status status="PASS" start="2026-04-22T08:13:35.447710" elapsed="0.000036"/>
+</return>
+<msg time="2026-04-22T08:13:35.447841" level="INFO">${result} = {'case_id': 'SEC-008', 'case_name': '浏览器安全设置检测', 'category': '应用安全', 'priority': '中', 'severity': '中', 'status': 'Pass', 'details': ['默认浏览器: ChromeHTML.7RGWLYIM5LTCEAY2EGGTYXUMUQ', '浏览器设置已检查', '注意: 建议...</msg>
+<var>${result}</var>
+<tag>SEC-008</tag>
+<tag>中优先级</tag>
+<tag>应用安全</tag>
+<doc>检测浏览器安全设置（默认浏览器、安全浏览等）</doc>
+<status status="PASS" start="2026-04-22T08:13:35.061189" elapsed="0.386666"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-04-22T08:13:35.448281" level="INFO">{'case_id': 'SEC-008', 'case_name': '浏览器安全设置检测', 'category': '应用安全', 'priority': '中', 'severity': '中', 'status': 'Pass', 'details': ['默认浏览器: ChromeHTML.7RGWLYIM5LTCEAY2EGGTYXUMUQ', '浏览器设置已检查', '注意: 建议手动检查Chrome/Edge/Firefox的安全设置'], 'findings': [], 'risk_level': 'Low', 'recommendations': []}</msg>
+<arg>${result}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-04-22T08:13:35.448074" elapsed="0.000237"/>
+</kw>
+<kw name="获取测试结果详细信息" owner="keywords">
+<kw name="Catenate" owner="BuiltIn">
+<msg time="2026-04-22T08:13:35.448908" level="INFO">${details} = 测试用例ID: SEC-008
+测试用例名称: 浏览器安全设置检测
+测试状态: Pass
+风险等级: Low
+详细信息:
+默认浏览器: ChromeHTML.7RGWLYIM5LTCEAY2EGGTYXUMUQ
+浏览器设置已检查
+注意: 建议手动检查Chrome/Edge/Firefox的安全设置</msg>
+<var>${details}</var>
+<arg>SEPARATOR=\n</arg>
+<arg>测试用例ID: ${result}[case_id]</arg>
+<arg>测试用例名称: ${result}[case_name]</arg>
+<arg>测试状态: ${result}[status]</arg>
+<arg>风险等级: ${result}[risk_level]</arg>
+<arg>详细信息:</arg>
+<arg>@{result}[details]</arg>
+<doc>Catenates the given items together and returns the resulted string.</doc>
+<status status="PASS" start="2026-04-22T08:13:35.448662" elapsed="0.000263"/>
+</kw>
+<return>
+<value>${details}</value>
+<status status="PASS" start="2026-04-22T08:13:35.448960" elapsed="0.000018"/>
+</return>
+<msg time="2026-04-22T08:13:35.449041" level="INFO">${details} = 测试用例ID: SEC-008
+测试用例名称: 浏览器安全设置检测
+测试状态: Pass
+风险等级: Low
+详细信息:
+默认浏览器: ChromeHTML.7RGWLYIM5LTCEAY2EGGTYXUMUQ
+浏览器设置已检查
+注意: 建议手动检查Chrome/Edge/Firefox的安全设置</msg>
+<var>${details}</var>
+<arg>${result}</arg>
+<doc>返回测试结果的详细信息字符串</doc>
+<status status="PASS" start="2026-04-22T08:13:35.448493" elapsed="0.000560"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-04-22T08:13:35.449265" level="INFO">测试用例ID: SEC-008
+测试用例名称: 浏览器安全设置检测
+测试状态: Pass
+风险等级: Low
+详细信息:
+默认浏览器: ChromeHTML.7RGWLYIM5LTCEAY2EGGTYXUMUQ
+浏览器设置已检查
+注意: 建议手动检查Chrome/Edge/Firefox的安全设置</msg>
+<arg>${details}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-04-22T08:13:35.449150" elapsed="0.000137"/>
+</kw>
+<doc>检测浏览器安全设置
+
+前置条件: 系统安装了主流浏览器
+
+测试步骤:
+1. 检查默认浏览器设置
+2. 验证浏览器安全更新状态
+3. 检查是否启用了安全浏览功能
+4. 检查扩展和插件配置
+
+预期结果:
+- 浏览器为最新版本
+- 安全浏览功能已启用
+- 未安装可疑或恶意扩展
+- 弹出窗口拦截功能已启用</doc>
+<tag>SEC-008</tag>
+<tag>中</tag>
+<tag>中优先级</tag>
+<tag>应用安全</tag>
+<status status="PASS" start="2026-04-22T08:13:35.060665" elapsed="0.388706"/>
+</test>
+<test id="s1-s3-t3" name="SEC-009_系统日志审计配置检测" line="56">
+<kw name="系统日志审计配置检测" owner="keywords">
+<kw name="Check System Log Audit Configuration" owner="AuditMonitoringLibrary">
+<msg time="2026-04-22T08:13:36.171984" level="INFO">${result} = {'case_id': 'SEC-009', 'case_name': '系统日志审计配置检测', 'category': '审计与监控', 'priority': '中', 'severity': '中', 'status': 'Pass', 'details': ['事件日志服务状态: Running'], 'findings': [], 'risk_level': 'Low', 'recom...</msg>
+<var>${result}</var>
+<status status="PASS" start="2026-04-22T08:13:35.450306" elapsed="0.721712"/>
+</kw>
+<return>
+<value>${result}</value>
+<status status="PASS" start="2026-04-22T08:13:36.172060" elapsed="0.000072"/>
+</return>
+<msg time="2026-04-22T08:13:36.172225" level="INFO">${result} = {'case_id': 'SEC-009', 'case_name': '系统日志审计配置检测', 'category': '审计与监控', 'priority': '中', 'severity': '中', 'status': 'Pass', 'details': ['事件日志服务状态: Running'], 'findings': [], 'risk_level': 'Low', 'recom...</msg>
+<var>${result}</var>
+<tag>SEC-009</tag>
+<tag>中优先级</tag>
+<tag>审计与监控</tag>
+<doc>检测事件日志服务状态和安全日志配置</doc>
+<status status="PASS" start="2026-04-22T08:13:35.450195" elapsed="0.722044"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-04-22T08:13:36.172578" level="INFO">{'case_id': 'SEC-009', 'case_name': '系统日志审计配置检测', 'category': '审计与监控', 'priority': '中', 'severity': '中', 'status': 'Pass', 'details': ['事件日志服务状态: Running'], 'findings': [], 'risk_level': 'Low', 'recommendations': []}</msg>
+<arg>${result}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-04-22T08:13:36.172403" elapsed="0.000200"/>
+</kw>
+<kw name="获取测试结果详细信息" owner="keywords">
+<kw name="Catenate" owner="BuiltIn">
+<msg time="2026-04-22T08:13:36.173186" level="INFO">${details} = 测试用例ID: SEC-009
+测试用例名称: 系统日志审计配置检测
+测试状态: Pass
+风险等级: Low
+详细信息:
+事件日志服务状态: Running</msg>
+<var>${details}</var>
+<arg>SEPARATOR=\n</arg>
+<arg>测试用例ID: ${result}[case_id]</arg>
+<arg>测试用例名称: ${result}[case_name]</arg>
+<arg>测试状态: ${result}[status]</arg>
+<arg>风险等级: ${result}[risk_level]</arg>
+<arg>详细信息:</arg>
+<arg>@{result}[details]</arg>
+<doc>Catenates the given items together and returns the resulted string.</doc>
+<status status="PASS" start="2026-04-22T08:13:36.172952" elapsed="0.000250"/>
+</kw>
+<return>
+<value>${details}</value>
+<status status="PASS" start="2026-04-22T08:13:36.173234" elapsed="0.000019"/>
+</return>
+<msg time="2026-04-22T08:13:36.173306" level="INFO">${details} = 测试用例ID: SEC-009
+测试用例名称: 系统日志审计配置检测
+测试状态: Pass
+风险等级: Low
+详细信息:
+事件日志服务状态: Running</msg>
+<var>${details}</var>
+<arg>${result}</arg>
+<doc>返回测试结果的详细信息字符串</doc>
+<status status="PASS" start="2026-04-22T08:13:36.172783" elapsed="0.000534"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-04-22T08:13:36.173567" level="INFO">测试用例ID: SEC-009
+测试用例名称: 系统日志审计配置检测
+测试状态: Pass
+风险等级: Low
+详细信息:
+事件日志服务状态: Running</msg>
+<arg>${details}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-04-22T08:13:36.173452" elapsed="0.000137"/>
+</kw>
+<doc>检测系统日志审计配置
+
+前置条件: 系统正常运行，具备管理员权限
+
+测试步骤:
+1. 检查Windows事件日志服务状态
+2. 验证日志记录配置
+3. 检查日志保留策略
+4. 查看是否有可疑事件记录
+
+预期结果:
+- Windows事件日志服务正在运行
+- 关键安全事件已启用日志记录
+- 日志保留时间配置合理
+- 未发现大量失败登录等可疑事件</doc>
+<tag>SEC-009</tag>
+<tag>中</tag>
+<tag>中优先级</tag>
+<tag>审计与监控</tag>
+<status status="PASS" start="2026-04-22T08:13:35.449618" elapsed="0.724091"/>
+</test>
+<doc>Windows系统安全测试套件 - 用户账户和应用安全相关测试
+包含用户账户安全、浏览器安全、系统日志审计等测试用例
+
+测试类别: 身份认证、应用安全、审计与监控
+测试环境: 本地Windows系统</doc>
+<status status="PASS" start="2026-04-22T08:13:34.211676" elapsed="1.962450"/>
+</suite>
+<status status="FAIL" start="2026-04-22T08:13:15.714214" elapsed="20.461006"/>
+</suite>
+<statistics>
+<total>
+<stat pass="7" fail="3" skip="0">All Tests</stat>
+</total>
+<tag>
+<stat pass="0" fail="1" skip="0">SEC-001</stat>
+<stat pass="1" fail="0" skip="0">SEC-002</stat>
+<stat pass="0" fail="1" skip="0">SEC-003</stat>
+<stat pass="1" fail="0" skip="0">SEC-004</stat>
+<stat pass="0" fail="1" skip="0">SEC-005</stat>
+<stat pass="1" fail="0" skip="0">SEC-006</stat>
+<stat pass="1" fail="0" skip="0">SEC-007</stat>
+<stat pass="1" fail="0" skip="0">SEC-008</stat>
+<stat pass="1" fail="0" skip="0">SEC-009</stat>
+<stat pass="1" fail="0" skip="0">SEC-010</stat>
+<stat pass="0" fail="1" skip="0">严重</stat>
+<stat pass="5" fail="0" skip="0">中</stat>
+<stat pass="5" fail="0" skip="0">中优先级</stat>
+<stat pass="1" fail="0" skip="0">审计与监控</stat>
+<stat pass="1" fail="0" skip="0">应用安全</stat>
+<stat pass="0" fail="1" skip="0">数据安全</stat>
+<stat pass="2" fail="1" skip="0">系统安全</stat>
+<stat pass="2" fail="1" skip="0">网络安全</stat>
+<stat pass="1" fail="0" skip="0">身份认证</stat>
+<stat pass="2" fail="2" skip="0">高</stat>
+<stat pass="2" fail="3" skip="0">高优先级</stat>
+</tag>
+<suite>
+<stat name="Testcases" id="s1" pass="7" fail="3" skip="0">Testcases</stat>
+<stat name="Network Security Tests" id="s1-s1" pass="1" fail="2" skip="0">Testcases.Network Security Tests</stat>
+<stat name="System Security Tests" id="s1-s2" pass="3" fail="1" skip="0">Testcases.System Security Tests</stat>
+<stat name="User App Security Tests" id="s1-s3" pass="3" fail="0" skip="0">Testcases.User App Security Tests</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

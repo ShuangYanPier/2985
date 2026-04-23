@@ -1,0 +1,198 @@
+{
+  "test_cases": [
+    {
+      "case_id": "SEC-001",
+      "case_name": "系统补丁更新状态检测",
+      "preconditions": "系统正常运行，具备管理员权限",
+      "test_steps": [
+        "1. 查看系统已安装的补丁列表",
+        "2. 检查是否安装了最新的安全更新",
+        "3. 验证Windows Update服务状态"
+      ],
+      "expected_results": [
+        "系统已安装所有关键安全更新",
+        "Windows Update服务处于运行状态",
+        "最近的安全更新安装时间不超过30天"
+      ],
+      "priority": "高",
+      "category": "系统安全",
+      "severity": "严重"
+    },
+    {
+      "case_id": "SEC-002",
+      "case_name": "Windows防火墙配置检测",
+      "preconditions": "系统正常运行，具备管理员权限",
+      "test_steps": [
+        "1. 检查Windows防火墙服务状态",
+        "2. 验证各网络配置文件（域、专用、公用）的防火墙状态",
+        "3. 检查防火墙规则配置"
+      ],
+      "expected_results": [
+        "Windows防火墙服务处于运行状态",
+        "所有网络配置文件的防火墙均已启用",
+        "未发现过于宽松的防火墙规则"
+      ],
+      "priority": "高",
+      "category": "网络安全",
+      "severity": "高"
+    },
+    {
+      "case_id": "SEC-003",
+      "case_name": "开放端口和服务检测",
+      "preconditions": "系统正常运行",
+      "test_steps": [
+        "1. 扫描系统所有监听端口",
+        "2. 识别每个端口对应的服务",
+        "3. 评估是否存在不必要的开放端口"
+      ],
+      "expected_results": [
+        "仅开放必要的网络端口",
+        "所有开放端口的服务均为已知且必要的",
+        "未发现高危服务（如Telnet、FTP等）开放"
+      ],
+      "priority": "高",
+      "category": "网络安全",
+      "severity": "高"
+    },
+    {
+      "case_id": "SEC-004",
+      "case_name": "用户账户安全检测",
+      "preconditions": "系统正常运行，具备管理员权限",
+      "test_steps": [
+        "1. 列出所有本地用户账户",
+        "2. 检查是否存在禁用或过期账户",
+        "3. 验证管理员账户数量和状态",
+        "4. 检查是否存在弱密码策略"
+      ],
+      "expected_results": [
+        "仅存在必要的用户账户",
+        "管理员账户数量合理（1-2个）",
+        "来宾账户已禁用",
+        "密码策略已配置（最小长度、复杂度要求等）"
+      ],
+      "priority": "高",
+      "category": "身份认证",
+      "severity": "高"
+    },
+    {
+      "case_id": "SEC-005",
+      "case_name": "SMB文件共享安全检测",
+      "preconditions": "系统正常运行，具备管理员权限",
+      "test_steps": [
+        "1. 检查系统是否开放SMB端口（139、445）",
+        "2. 列出所有共享文件夹",
+        "3. 检查共享文件夹的权限配置",
+        "4. 验证SMB协议版本"
+      ],
+      "expected_results": [
+        "如非必要，SMB端口不应对外暴露",
+        "共享文件夹权限配置合理",
+        "使用SMB 3.0及以上版本",
+        "未发现敏感文件夹共享给所有人"
+      ],
+      "priority": "高",
+      "category": "数据安全",
+      "severity": "高"
+    },
+    {
+      "case_id": "SEC-006",
+      "case_name": "自动更新配置检测",
+      "preconditions": "系统正常运行",
+      "test_steps": [
+        "1. 检查Windows自动更新配置",
+        "2. 验证更新下载和安装设置",
+        "3. 检查是否配置了延迟更新"
+      ],
+      "expected_results": [
+        "自动更新已启用",
+        "更新设置为自动下载并安装",
+        "未配置过长的延迟更新"
+      ],
+      "priority": "中",
+      "category": "系统安全",
+      "severity": "中"
+    },
+    {
+      "case_id": "SEC-007",
+      "case_name": "网络连接安全检测",
+      "preconditions": "系统正常运行，已连接网络",
+      "test_steps": [
+        "1. 检查当前网络连接类型（专用/公用）",
+        "2. 验证DNS服务器配置",
+        "3. 检查是否存在可疑的网络连接"
+      ],
+      "expected_results": [
+        "家庭/工作网络使用专用网络配置",
+        "DNS服务器配置合理（非恶意DNS）",
+        "未发现可疑的外部连接"
+      ],
+      "priority": "中",
+      "category": "网络安全",
+      "severity": "中"
+    },
+    {
+      "case_id": "SEC-008",
+      "case_name": "浏览器安全设置检测",
+      "preconditions": "系统安装了主流浏览器",
+      "test_steps": [
+        "1. 检查默认浏览器设置",
+        "2. 验证浏览器安全更新状态",
+        "3. 检查是否启用了安全浏览功能",
+        "4. 检查扩展和插件配置"
+      ],
+      "expected_results": [
+        "浏览器为最新版本",
+        "安全浏览功能已启用",
+        "未安装可疑或恶意扩展",
+        "弹出窗口拦截功能已启用"
+      ],
+      "priority": "中",
+      "category": "应用安全",
+      "severity": "中"
+    },
+    {
+      "case_id": "SEC-009",
+      "case_name": "系统日志审计配置检测",
+      "preconditions": "系统正常运行，具备管理员权限",
+      "test_steps": [
+        "1. 检查Windows事件日志服务状态",
+        "2. 验证日志记录配置",
+        "3. 检查日志保留策略",
+        "4. 查看是否有可疑事件记录"
+      ],
+      "expected_results": [
+        "Windows事件日志服务正在运行",
+        "关键安全事件已启用日志记录",
+        "日志保留时间配置合理",
+        "未发现大量失败登录等可疑事件"
+      ],
+      "priority": "中",
+      "category": "审计与监控",
+      "severity": "中"
+    },
+    {
+      "case_id": "SEC-010",
+      "case_name": "基于虚拟化的安全性(VBS)检测",
+      "preconditions": "系统为Windows 10/11，支持虚拟化",
+      "test_steps": [
+        "1. 检查基于虚拟化的安全性状态",
+        "2. 验证内存完整性（HVCI）状态",
+        "3. 检查安全启动状态"
+      ],
+      "expected_results": [
+        "基于虚拟化的安全性已启用",
+        "内存完整性（HVCI）已启用",
+        "安全启动已启用并配置正确"
+      ],
+      "priority": "中",
+      "category": "系统安全",
+      "severity": "中"
+    }
+  ],
+  "metadata": {
+    "test_date": "2026-04-21",
+    "target_system": "Windows 11 家庭中文版",
+    "target_hostname": "LAPTOP-GMHSGOAG",
+    "test_environment": "本机安全测试"
+  }
+}
