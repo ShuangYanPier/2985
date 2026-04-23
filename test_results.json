@@ -11,10 +11,11 @@
                            "findings":  [
                                             "Windows Update service is not running"
                                         ],
-                           "status":  "Fail",
+                           "status":  "Warning",
                            "details":  [
                                            "Installed hotfixes count: 4",
                                            "Hotfixes installed in last 90 days: 4",
+                                           "Security updates count: 2",
                                            "Windows Update service status: Stopped"
                                        ]
                        },
@@ -30,31 +31,153 @@
                                         ],
                            "status":  "Pass",
                            "details":  [
-                                           "Windows Firewall service status: Running",
-                                           "Firewall profiles checked"
+                                           "Windows Firewall service (MpsSvc) status: Running",
+                                           "Firewall profiles checked",
+                                           "",
+                                           "鍩熼厤缃枃浠?璁剧疆: ",
+                                           "----------------------------------------------------------------------",
+                                           "鐘舵€?                                 鍚敤",
+                                           "闃茬伀澧欑瓥鐣?                         BlockInbound,AllowOutbound",
+                                           "LocalFirewallRules                    N/A (浠?GPO 瀛樺偍)",
+                                           "LocalConSecRules                      N/A (浠?GPO 瀛樺偍)",
+                                           "InboundUserNotification               鍚敤",
+                                           "RemoteManagement                      绂佺敤",
+                                           "UnicastResponseToMulticast            鍚敤",
+                                           "",
+                                           "鏃ュ織:",
+                                           "LogAllowedConnections                 绂佺敤",
+                                           "LogDroppedConnections                 绂佺敤",
+                                           "FileName                              %systemroot%\\system32\\LogFiles\\Firewall\\pfirewall.log",
+                                           "MaxFileSize                           4096",
+                                           "",
+                                           "",
+                                           "涓撶敤閰嶇疆鏂囦欢 璁剧疆: ",
+                                           "----------------------------------------------------------------------",
+                                           "鐘舵€?                                 鍚敤",
+                                           "闃茬伀澧欑瓥鐣?                         BlockInbound,AllowOutbound",
+                                           "LocalFirewallRules                    N/A (浠?GPO 瀛樺偍)",
+                                           "LocalConSecRules                      N/A (浠?GPO 瀛樺偍)",
+                                           "InboundUserNotification               鍚敤",
+                                           "RemoteManagement                      绂佺敤",
+                                           "UnicastResponseToMulticast            鍚敤",
+                                           "",
+                                           "鏃ュ織:",
+                                           "LogAllowedConnections                 绂佺敤",
+                                           "LogDroppedConnections                 绂佺敤",
+                                           "FileName                              %systemroot%\\system32\\LogFiles\\Firewall\\pfirewall.log",
+                                           "MaxFileSize                           4096",
+                                           "",
+                                           "",
+                                           "鍏敤閰嶇疆鏂囦欢 璁剧疆: ",
+                                           "----------------------------------------------------------------------",
+                                           "鐘舵€?                                 鍚敤",
+                                           "闃茬伀澧欑瓥鐣?                         BlockInbound,AllowOutbound",
+                                           "LocalFirewallRules                    N/A (浠?GPO 瀛樺偍)",
+                                           "LocalConSecRules                      N/A (浠?GPO 瀛樺偍)",
+                                           "InboundUserNotification               鍚敤",
+                                           "RemoteManagement                      绂佺敤",
+                                           "UnicastResponseToMulticast            鍚敤",
+                                           "",
+                                           "鏃ュ織:",
+                                           "LogAllowedConnections                 绂佺敤",
+                                           "LogDroppedConnections                 绂佺敤",
+                                           "FileName                              %systemroot%\\system32\\LogFiles\\Firewall\\pfirewall.log",
+                                           "MaxFileSize                           4096",
+                                           "",
+                                           "纭畾銆?",
+                                           "",
+                                           "Inbound rules checked",
+                                           "Outbound rules checked"
                                        ]
                        },
                        {
                            "recommendations":  [
-                                                   "Review port 135 exposure",
-                                                   "Review port 445 exposure",
-                                                   "Review port 139 exposure",
-                                                   "Review port 135 exposure",
-                                                   "Review port 445 exposure"
+                                                   "Review these port exposures, close if not necessary"
                                                ],
                            "case_name":  "Open Ports and Services Detection",
                            "case_id":  "SEC-003",
                            "risk_level":  "High",
                            "findings":  [
-                                            "High-risk port 135 is listening",
-                                            "High-risk port 445 is listening",
-                                            "High-risk port 139 is listening",
-                                            "High-risk port 135 is listening",
-                                            "High-risk port 445 is listening"
+                                            "High-risk ports exposed: 445, 135, 139, 135"
                                         ],
-                           "status":  "Fail",
+                           "status":  "Warning",
                            "details":  [
-                                           "Listening ports found: 35"
+                                           "Listening ports found: 38",
+                                           "  TCP    0.0.0.0:135            0.0.0.0:0              LISTENING       1908",
+                                           "  TCP    0.0.0.0:445            0.0.0.0:0              LISTENING       4",
+                                           "  TCP    0.0.0.0:5040           0.0.0.0:0              LISTENING       12192",
+                                           "  TCP    0.0.0.0:7680           0.0.0.0:0              LISTENING       12308",
+                                           "  TCP    0.0.0.0:49664          0.0.0.0:0              LISTENING       1684",
+                                           "  TCP    0.0.0.0:49665          0.0.0.0:0              LISTENING       1576",
+                                           "  TCP    0.0.0.0:49666          0.0.0.0:0              LISTENING       2260",
+                                           "  TCP    0.0.0.0:49667          0.0.0.0:0              LISTENING       3296",
+                                           "  TCP    0.0.0.0:49670          0.0.0.0:0              LISTENING       4640",
+                                           "  TCP    0.0.0.0:49684          0.0.0.0:0              LISTENING       1656",
+                                           "  TCP    127.0.0.1:80           0.0.0.0:0              LISTENING       5584",
+                                           "  TCP    127.0.0.1:5283         0.0.0.0:0              LISTENING       20492",
+                                           "  TCP    127.0.0.1:7890         0.0.0.0:0              LISTENING       34104",
+                                           "  TCP    127.0.0.1:7891         0.0.0.0:0              LISTENING       34104",
+                                           "  TCP    127.0.0.1:7897         0.0.0.0:0              LISTENING       34104",
+                                           "  TCP    127.0.0.1:9097         0.0.0.0:0              LISTENING       34104",
+                                           "  TCP    127.0.0.1:9528         0.0.0.0:0              LISTENING       5564",
+                                           "  TCP    127.0.0.1:12900        0.0.0.0:0              LISTENING       32764",
+                                           "  TCP    127.0.0.1:17788        0.0.0.0:0              LISTENING       38020",
+                                           "  TCP    127.0.0.1:33211        0.0.0.0:0              LISTENING       5180",
+                                           "  TCP    127.0.0.1:33331        0.0.0.0:0              LISTENING       30380",
+                                           "  TCP    127.0.0.1:50884        0.0.0.0:0              LISTENING       48108",
+                                           "  TCP    127.0.0.1:51000        0.0.0.0:0              LISTENING       36180",
+                                           "  TCP    127.0.0.1:58445        0.0.0.0:0              LISTENING       42684",
+                                           "  TCP    127.0.0.1:58521        0.0.0.0:0              LISTENING       15848",
+                                           "  TCP    172.20.82.78:139       0.0.0.0:0              LISTENING       4",
+                                           "  TCP    [::]:135               [::]:0                 LISTENING       1908",
+                                           "  TCP    [::]:445               [::]:0                 LISTENING       4",
+                                           "  TCP    [::]:7680              [::]:0                 LISTENING       12308",
+                                           "  TCP    [::]:49664             [::]:0                 LISTENING       1684",
+                                           "  TCP    [::]:49665             [::]:0                 LISTENING       1576",
+                                           "  TCP    [::]:49666             [::]:0                 LISTENING       2260",
+                                           "  TCP    [::]:49667             [::]:0                 LISTENING       3296",
+                                           "  TCP    [::]:49670             [::]:0                 LISTENING       4640",
+                                           "  TCP    [::]:49684             [::]:0                 LISTENING       1656",
+                                           "  TCP    [::1]:42050            [::]:0                 LISTENING       33560",
+                                           "  TCP    [::1]:49671            [::]:0                 LISTENING       5324",
+                                           "  TCP    [::1]:61197            [::]:0                 LISTENING       28736",
+                                           "Detailed port information:",
+                                           "Port 61197 - Status: Listen",
+                                           "Port 49684 - Status: Listen",
+                                           "Port 49671 - Status: Listen",
+                                           "Port 49670 - Status: Listen",
+                                           "Port 49667 - Status: Listen",
+                                           "Port 49666 - Status: Listen",
+                                           "Port 49665 - Status: Listen",
+                                           "Port 49664 - Status: Listen",
+                                           "Port 42050 - Status: Listen",
+                                           "Port 7680 - Status: Listen",
+                                           "Port 445 - Status: Listen",
+                                           "Port 135 - Status: Listen",
+                                           "Port 58521 - Status: Listen",
+                                           "Port 58445 - Status: Listen",
+                                           "Port 51000 - Status: Listen",
+                                           "Port 50884 - Status: Listen",
+                                           "Port 49684 - Status: Listen",
+                                           "Port 49670 - Status: Listen",
+                                           "Port 49667 - Status: Listen",
+                                           "Port 49666 - Status: Listen",
+                                           "Port 49665 - Status: Listen",
+                                           "Port 49664 - Status: Listen",
+                                           "Port 33331 - Status: Listen",
+                                           "Port 33211 - Status: Listen",
+                                           "Port 17788 - Status: Listen",
+                                           "Port 12900 - Status: Listen",
+                                           "Port 9528 - Status: Listen",
+                                           "Port 9097 - Status: Listen",
+                                           "Port 7897 - Status: Listen",
+                                           "Port 7891 - Status: Listen",
+                                           "Port 7890 - Status: Listen",
+                                           "Port 5283 - Status: Listen",
+                                           "Port 5040 - Status: Listen",
+                                           "Port 139 - Status: Listen",
+                                           "Port 135 - Status: Listen",
+                                           "Port 80 - Status: Listen"
                                        ]
                        },
                        {
@@ -69,25 +192,69 @@
                                         ],
                            "status":  "Pass",
                            "details":  [
-                                           "Local users: 5",
-                                           "Disabled users: 4",
-                                           "Admin members: 2"
+                                           "Local user accounts:",
+                                           "Username: Administrator, Enabled: False, LastLogon: 11/12/2024 22:28:27",
+                                           "Username: DefaultAccount, Enabled: False, LastLogon: ",
+                                           "Username: Guest, Enabled: False, LastLogon: ",
+                                           "Username: WDAGUtilityAccount, Enabled: False, LastLogon: ",
+                                           "Username: 褚佳, Enabled: True, LastLogon: 04/23/2026 14:07:42",
+                                           "Disabled users count: 4",
+                                           "Administrators group members:",
+                                           " - LAPTOP-GMHSGOAG\\Administrator",
+                                           " - LAPTOP-GMHSGOAG\\褚佳",
+                                           "Password policy:",
+                                           "强制用户在时间到期之后多久必须注销?:     从不",
+                                           "密码最短使用期限(天):                    0",
+                                           "密码最长使用期限(天):                    42",
+                                           "密码长度最小值:                          0",
+                                           "保持的密码历史记录长度:                  None",
+                                           "锁定阈值:                                10",
+                                           "锁定持续时间(分):                        10",
+                                           "锁定观测窗口(分):                        10",
+                                           "计算机角色:                              WORKSTATION",
+                                           "命令成功完成。",
+                                           ""
                                        ]
                        },
                        {
                            "recommendations":  [
-                                                   "Review SMB share security"
+                                                   "Restrict SMB ports to local or trusted network if not necessary"
                                                ],
                            "case_name":  "SMB File Share Security Detection",
                            "case_id":  "SEC-005",
                            "risk_level":  "Medium",
                            "findings":  [
-                                            "SMB ports are open (139/445)"
+                                            "SMB ports are exposed externally"
                                         ],
-                           "status":  "Fail",
+                           "status":  "Pass",
                            "details":  [
-                                           "SMB ports listening: 3",
-                                           "Shared folders: 4"
+                                           "SMB ports listening status:",
+                                           "Port 445 - Address: ::",
+                                           "Port 139 - Address: 172.20.82.78",
+                                           "Shared folders list:",
+                                           "Share: ADMIN$, Path: C:\\Windows, Description: 远程管理",
+                                           "Share: C$, Path: C:\\, Description: 默认共享",
+                                           "Share: D$, Path: D:\\, Description: 默认共享",
+                                           "Share: IPC$, Path: , Description: 远程 IPC",
+                                           "Share \u0027ADMIN$\u0027 permissions:",
+                                           " - BUILTIN\\Administrators: Full",
+                                           " - BUILTIN\\Backup Operators: Full",
+                                           " - NT AUTHORITY\\INTERACTIVE: Full",
+                                           "Share \u0027C$\u0027 permissions:",
+                                           " - BUILTIN\\Administrators: Full",
+                                           " - BUILTIN\\Backup Operators: Full",
+                                           " - NT AUTHORITY\\INTERACTIVE: Full",
+                                           "Share \u0027D$\u0027 permissions:",
+                                           " - BUILTIN\\Administrators: Full",
+                                           " - BUILTIN\\Backup Operators: Full",
+                                           " - NT AUTHORITY\\INTERACTIVE: Full",
+                                           "Share \u0027IPC$\u0027 permissions:",
+                                           " - BUILTIN\\Administrators: Full",
+                                           " - BUILTIN\\Backup Operators: Full",
+                                           " - NT AUTHORITY\\INTERACTIVE: Full",
+                                           "SMB server configuration:",
+                                           "SMB1 protocol enabled: False",
+                                           "SMB2 protocol enabled: True"
                                        ]
                        },
                        {
@@ -102,7 +269,14 @@
                                         ],
                            "status":  "Pass",
                            "details":  [
-                                           "Windows Update settings checked"
+                                           "Windows automatic update configuration:",
+                                           "AUOptions: ",
+                                           "NoAutoUpdate: ",
+                                           "Update policy settings:",
+                                           "Deferred update settings:",
+                                           "BranchReadinessLevel: ",
+                                           "DeferFeatureUpdatesPeriodInDays: ",
+                                           "DeferQualityUpdatesPeriodInDays: "
                                        ]
                        },
                        {
@@ -117,8 +291,15 @@
                                         ],
                            "status":  "Pass",
                            "details":  [
-                                           "Network profiles: ",
-                                           "DNS settings checked"
+                                           "Network connection configuration:",
+                                           "Network: CLCN_Reader, Type: Public",
+                                           "DNS server configuration:",
+                                           "Interface: 本地连接* 1, DNS: ",
+                                           "Interface: 本地连接* 2, DNS: ",
+                                           "Interface: WLAN, DNS: 114.114.114.114, 8.8.8.8",
+                                           "Interface: 蓝牙网络连接, DNS: ",
+                                           "Interface: Loopback Pseudo-Interface 1, DNS: ",
+                                           "Established external connections: 148"
                                        ]
                        },
                        {
@@ -133,8 +314,8 @@
                                         ],
                            "status":  "Pass",
                            "details":  [
-                                           "Browser settings checked",
-                                           "Note: Manual check recommended for Chrome/Edge/Firefox"
+                                           "Default browser ProgID: ChromeHTML.7RGWLYIM5LTCEAY2EGGTYXUMUQ",
+                                           "Internet Explorer version: 11.1882.26100.0"
                                        ]
                        },
                        {
@@ -149,8 +330,8 @@
                                         ],
                            "status":  "Pass",
                            "details":  [
-                                           "Event Log service status: Running",
-                                           "Security log enabled: True"
+                                           "Windows Event Log service status: Running",
+                                           "Total event logs configured: 408"
                                        ]
                        },
                        {
@@ -165,18 +346,22 @@
                                         ],
                            "status":  "Pass",
                            "details":  [
-                                           "VBS settings checked",
-                                           "Secure Boot: True"
+                                           "DeviceGuard registry settings:",
+                                           "EnableVirtualizationBasedSecurity: 1",
+                                           "RequireMicrosoftSignedBootChain: 1",
+                                           "HVCI (Memory Integrity) settings:",
+                                           "Enabled: 1",
+                                           "WasEnabledBy: 1"
                                        ]
                        }
                    ],
-    "test_date":  "2026-04-21 20:16:35",
+    "test_date":  "2026-04-23 18:36:47",
     "summary":  {
                     "total":  10,
-                    "passed":  7,
+                    "passed":  8,
                     "error":  0,
-                    "warning":  0,
-                    "failed":  3
+                    "warning":  2,
+                    "failed":  0
                 },
     "target_system":  "Windows 11 Home Chinese Edition",
     "target_hostname":  "LAPTOP-GMHSGOAG"

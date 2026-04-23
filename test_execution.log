@@ -1,5 +1,1038 @@
-ËÆæËÆ°Âπ∂ÂºÄÂèë‰∏Ä‰∏™ÂÖ∑ÊúâGUIÁöÑËÆ∞Ë¥¶Â∞èÂ∑•ÂÖ∑ÔºåË¶ÅÊ±ÇÔºö
-1. Âü∫Êú¨ËÆ∞Ë¥¶ÂäüËÉΩÔºöÊî∂ÂÖ•ËÆ∞ÂΩïÊ®°Âùó„ÄÅÊîØÂá∫ËÆ∞ÂΩïÊ®°Âùó„ÄÅ‰∫§ÊòìÊü•ËØ¢ÂäüËÉΩ
-2. Êï∞ÊçÆÁÆ°ÁêÜÂäüËÉΩÔºö‰∫§ÊòìÊï∞ÊçÆÁöÑÊ∑ªÂä†„ÄÅÁºñËæë„ÄÅÂà†Èô§Êìç‰Ωú„ÄÅÊï∞ÊçÆÊåÅ‰πÖÂåñÂ≠òÂÇ®ÔºåÁ°Æ‰øùÁ®ãÂ∫èÂÖ≥Èó≠ÂêéÊï∞ÊçÆ‰∏ç‰∏¢Â§±
-3. ÁªüËÆ°ÂàÜÊûêÂäüËÉΩÔºöÊúàÂ∫¶/Âπ¥Â∫¶Êî∂ÊîØÊ±áÊÄªÁªüËÆ°„ÄÅÊîØÂá∫Á±ªÂà´Âç†ÊØîÂàÜÊûêÂõæË°®
-Êèê‰æõÂèØÊâßË°åÁ®ãÂ∫èÊñá‰ª∂ÂèäÁõ∏ÂÖ≥ÊñáÊ°£ÔºåÁ°Æ‰øùÁî®Êà∑ËÉΩÂ§üÈ°∫Âà©ÂÆâË£ÖÂíå‰ΩøÁî®ËØ•ËÆ∞Ë¥¶Â∑•ÂÖ∑„ÄÇ
+[2026-04-23 18:33:19] [INFO] ==============================================
+[2026-04-23 18:33:19] [INFO] Starting Local Security Test
+[2026-04-23 18:33:19] [INFO] Test Time: 04/23/2026 18:33:19
+[2026-04-23 18:33:19] [INFO] ==============================================
+[2026-04-23 18:33:19] [INFO] 
+[2026-04-23 18:33:19] [INFO] ==============================================
+[2026-04-23 18:33:19] [INFO] Executing Test Case SEC-001: System Patch Update Status
+[2026-04-23 18:33:19] [INFO] ==============================================
+[2026-04-23 18:33:19] [INFO] Step 1: Checking installed hotfixes
+[2026-04-23 18:33:20] [INFO] Installed hotfixes: 4
+[2026-04-23 18:33:20] [INFO] Recent hotfixes (90 days): 4
+[2026-04-23 18:33:20] [INFO] Step 2: Checking for critical security updates
+[2026-04-23 18:33:20] [INFO] Security updates: 2
+[2026-04-23 18:33:20] [INFO] Step 3: Checking Windows Update service status
+[2026-04-23 18:33:20] [INFO] Windows Update service: Stopped
+[2026-04-23 18:33:20] [INFO] 
+[2026-04-23 18:33:20] [INFO] ==============================================
+[2026-04-23 18:33:20] [INFO] Executing Test Case SEC-002: Windows Firewall Configuration
+[2026-04-23 18:33:20] [INFO] ==============================================
+[2026-04-23 18:33:20] [INFO] Step 1: Checking Windows Firewall service
+[2026-04-23 18:33:20] [INFO] Firewall service: Running
+[2026-04-23 18:33:20] [INFO] Step 2: Checking firewall profiles
+[2026-04-23 18:33:20] [INFO] Firewall profiles checked
+[2026-04-23 18:33:20] [INFO] 
+[2026-04-23 18:33:20] [INFO] ÂüüÈÖçÁΩÆÊñá‰ª?ËÆæÁΩÆ: 
+[2026-04-23 18:33:20] [INFO] ----------------------------------------------------------------------
+[2026-04-23 18:33:20] [INFO] Áä∂ÊÄ?                                 ÂêØÁî®
+[2026-04-23 18:33:20] [INFO] Èò≤ÁÅ´Â¢ôÁ≠ñÁï?                         BlockInbound,AllowOutbound
+[2026-04-23 18:33:20] [INFO] LocalFirewallRules                    N/A (‰ª?GPO Â≠òÂÇ®)
+[2026-04-23 18:33:20] [INFO] LocalConSecRules                      N/A (‰ª?GPO Â≠òÂÇ®)
+[2026-04-23 18:33:20] [INFO] InboundUserNotification               ÂêØÁî®
+[2026-04-23 18:33:20] [INFO] RemoteManagement                      Á¶ÅÁî®
+[2026-04-23 18:33:20] [INFO] UnicastResponseToMulticast            ÂêØÁî®
+[2026-04-23 18:33:20] [INFO] 
+[2026-04-23 18:33:20] [INFO] Êó•Âøó:
+[2026-04-23 18:33:20] [INFO] LogAllowedConnections                 Á¶ÅÁî®
+[2026-04-23 18:33:20] [INFO] LogDroppedConnections                 Á¶ÅÁî®
+[2026-04-23 18:33:20] [INFO] FileName                              %systemroot%\system32\LogFiles\Firewall\pfirewall.log
+[2026-04-23 18:33:20] [INFO] MaxFileSize                           4096
+[2026-04-23 18:33:20] [INFO] 
+[2026-04-23 18:33:20] [INFO] 
+[2026-04-23 18:33:20] [INFO] ‰∏ìÁî®ÈÖçÁΩÆÊñá‰ª∂ ËÆæÁΩÆ: 
+[2026-04-23 18:33:20] [INFO] ----------------------------------------------------------------------
+[2026-04-23 18:33:20] [INFO] Áä∂ÊÄ?                                 ÂêØÁî®
+[2026-04-23 18:33:20] [INFO] Èò≤ÁÅ´Â¢ôÁ≠ñÁï?                         BlockInbound,AllowOutbound
+[2026-04-23 18:33:20] [INFO] LocalFirewallRules                    N/A (‰ª?GPO Â≠òÂÇ®)
+[2026-04-23 18:33:20] [INFO] LocalConSecRules                      N/A (‰ª?GPO Â≠òÂÇ®)
+[2026-04-23 18:33:20] [INFO] InboundUserNotification               ÂêØÁî®
+[2026-04-23 18:33:20] [INFO] RemoteManagement                      Á¶ÅÁî®
+[2026-04-23 18:33:20] [INFO] UnicastResponseToMulticast            ÂêØÁî®
+[2026-04-23 18:33:20] [INFO] 
+[2026-04-23 18:33:20] [INFO] Êó•Âøó:
+[2026-04-23 18:33:20] [INFO] LogAllowedConnections                 Á¶ÅÁî®
+[2026-04-23 18:33:20] [INFO] LogDroppedConnections                 Á¶ÅÁî®
+[2026-04-23 18:33:20] [INFO] FileName                              %systemroot%\system32\LogFiles\Firewall\pfirewall.log
+[2026-04-23 18:33:20] [INFO] MaxFileSize                           4096
+[2026-04-23 18:33:20] [INFO] 
+[2026-04-23 18:33:20] [INFO] 
+[2026-04-23 18:33:20] [INFO] ÂÖ¨Áî®ÈÖçÁΩÆÊñá‰ª∂ ËÆæÁΩÆ: 
+[2026-04-23 18:33:20] [INFO] ----------------------------------------------------------------------
+[2026-04-23 18:33:20] [INFO] Áä∂ÊÄ?                                 ÂêØÁî®
+[2026-04-23 18:33:20] [INFO] Èò≤ÁÅ´Â¢ôÁ≠ñÁï?                         BlockInbound,AllowOutbound
+[2026-04-23 18:33:20] [INFO] LocalFirewallRules                    N/A (‰ª?GPO Â≠òÂÇ®)
+[2026-04-23 18:33:20] [INFO] LocalConSecRules                      N/A (‰ª?GPO Â≠òÂÇ®)
+[2026-04-23 18:33:20] [INFO] InboundUserNotification               ÂêØÁî®
+[2026-04-23 18:33:20] [INFO] RemoteManagement                      Á¶ÅÁî®
+[2026-04-23 18:33:20] [INFO] UnicastResponseToMulticast            ÂêØÁî®
+[2026-04-23 18:33:20] [INFO] 
+[2026-04-23 18:33:20] [INFO] Êó•Âøó:
+[2026-04-23 18:33:20] [INFO] LogAllowedConnections                 Á¶ÅÁî®
+[2026-04-23 18:33:20] [INFO] LogDroppedConnections                 Á¶ÅÁî®
+[2026-04-23 18:33:20] [INFO] FileName                              %systemroot%\system32\LogFiles\Firewall\pfirewall.log
+[2026-04-23 18:33:20] [INFO] MaxFileSize                           4096
+[2026-04-23 18:33:20] [INFO] 
+[2026-04-23 18:33:20] [INFO] Á°ÆÂÆö„Ä?
+[2026-04-23 18:33:20] [INFO] 
+[2026-04-23 18:33:20] [INFO] Step 3: Checking firewall rules
+[2026-04-23 18:33:21] [INFO] Inbound and outbound rules checked
+[2026-04-23 18:33:23] [INFO] 
+[2026-04-23 18:33:23] [INFO] ==============================================
+[2026-04-23 18:33:23] [INFO] Executing Test Case SEC-003: Open Ports and Services
+[2026-04-23 18:33:23] [INFO] ==============================================
+[2026-04-23 18:33:23] [INFO] Step 1: Scanning listening ports
+[2026-04-23 18:33:23] [INFO]   TCP    0.0.0.0:135            0.0.0.0:0              LISTENING       1908
+[2026-04-23 18:33:23] [INFO]   TCP    0.0.0.0:445            0.0.0.0:0              LISTENING       4
+[2026-04-23 18:33:23] [INFO]   TCP    0.0.0.0:5040           0.0.0.0:0              LISTENING       12192
+[2026-04-23 18:33:23] [INFO]   TCP    0.0.0.0:7680           0.0.0.0:0              LISTENING       12308
+[2026-04-23 18:33:23] [INFO]   TCP    0.0.0.0:49664          0.0.0.0:0              LISTENING       1684
+[2026-04-23 18:33:23] [INFO]   TCP    0.0.0.0:49665          0.0.0.0:0              LISTENING       1576
+[2026-04-23 18:33:23] [INFO]   TCP    0.0.0.0:49666          0.0.0.0:0              LISTENING       2260
+[2026-04-23 18:33:23] [INFO]   TCP    0.0.0.0:49667          0.0.0.0:0              LISTENING       3296
+[2026-04-23 18:33:23] [INFO]   TCP    0.0.0.0:49670          0.0.0.0:0              LISTENING       4640
+[2026-04-23 18:33:23] [INFO]   TCP    0.0.0.0:49684          0.0.0.0:0              LISTENING       1656
+[2026-04-23 18:33:23] [INFO]   TCP    127.0.0.1:80           0.0.0.0:0              LISTENING       5584
+[2026-04-23 18:33:23] [INFO]   TCP    127.0.0.1:5283         0.0.0.0:0              LISTENING       20492
+[2026-04-23 18:33:23] [INFO]   TCP    127.0.0.1:7890         0.0.0.0:0              LISTENING       34104
+[2026-04-23 18:33:23] [INFO]   TCP    127.0.0.1:7891         0.0.0.0:0              LISTENING       34104
+[2026-04-23 18:33:23] [INFO]   TCP    127.0.0.1:7897         0.0.0.0:0              LISTENING       34104
+[2026-04-23 18:33:23] [INFO]   TCP    127.0.0.1:9097         0.0.0.0:0              LISTENING       34104
+[2026-04-23 18:33:23] [INFO]   TCP    127.0.0.1:9528         0.0.0.0:0              LISTENING       5564
+[2026-04-23 18:33:23] [INFO]   TCP    127.0.0.1:12900        0.0.0.0:0              LISTENING       32764
+[2026-04-23 18:33:23] [INFO]   TCP    127.0.0.1:17788        0.0.0.0:0              LISTENING       38020
+[2026-04-23 18:33:23] [INFO]   TCP    127.0.0.1:33211        0.0.0.0:0              LISTENING       5180
+[2026-04-23 18:33:23] [INFO]   TCP    127.0.0.1:33331        0.0.0.0:0              LISTENING       30380
+[2026-04-23 18:33:23] [INFO]   TCP    127.0.0.1:50884        0.0.0.0:0              LISTENING       48108
+[2026-04-23 18:33:23] [INFO]   TCP    127.0.0.1:51000        0.0.0.0:0              LISTENING       36180
+[2026-04-23 18:33:23] [INFO]   TCP    127.0.0.1:58445        0.0.0.0:0              LISTENING       42684
+[2026-04-23 18:33:23] [INFO]   TCP    127.0.0.1:58521        0.0.0.0:0              LISTENING       15848
+[2026-04-23 18:33:23] [INFO]   TCP    172.20.82.78:139       0.0.0.0:0              LISTENING       4
+[2026-04-23 18:33:23] [INFO]   TCP    [::]:135               [::]:0                 LISTENING       1908
+[2026-04-23 18:33:23] [INFO]   TCP    [::]:445               [::]:0                 LISTENING       4
+[2026-04-23 18:33:23] [INFO]   TCP    [::]:7680              [::]:0                 LISTENING       12308
+[2026-04-23 18:33:23] [INFO]   TCP    [::]:49664             [::]:0                 LISTENING       1684
+[2026-04-23 18:33:23] [INFO]   TCP    [::]:49665             [::]:0                 LISTENING       1576
+[2026-04-23 18:33:23] [INFO]   TCP    [::]:49666             [::]:0                 LISTENING       2260
+[2026-04-23 18:33:23] [INFO]   TCP    [::]:49667             [::]:0                 LISTENING       3296
+[2026-04-23 18:33:23] [INFO]   TCP    [::]:49670             [::]:0                 LISTENING       4640
+[2026-04-23 18:33:23] [INFO]   TCP    [::]:49684             [::]:0                 LISTENING       1656
+[2026-04-23 18:33:23] [INFO]   TCP    [::1]:42050            [::]:0                 LISTENING       33560
+[2026-04-23 18:33:23] [INFO]   TCP    [::1]:49671            [::]:0                 LISTENING       5324
+[2026-04-23 18:33:23] [INFO]   TCP    [::1]:61197            [::]:0                 LISTENING       28736
+[2026-04-23 18:33:23] [INFO] Step 2: Identifying services for each port
+[2026-04-23 18:33:25] [INFO] Port 61197 - Status: Listen
+[2026-04-23 18:33:25] [INFO] Port 49684 - Status: Listen
+[2026-04-23 18:33:25] [INFO] Port 49671 - Status: Listen
+[2026-04-23 18:33:25] [INFO] Port 49670 - Status: Listen
+[2026-04-23 18:33:25] [INFO] Port 49667 - Status: Listen
+[2026-04-23 18:33:25] [INFO] Port 49666 - Status: Listen
+[2026-04-23 18:33:25] [INFO] Port 49665 - Status: Listen
+[2026-04-23 18:33:25] [INFO] Port 49664 - Status: Listen
+[2026-04-23 18:33:25] [INFO] Port 42050 - Status: Listen
+[2026-04-23 18:33:25] [INFO] Port 7680 - Status: Listen
+[2026-04-23 18:33:25] [INFO] Port 445 - Status: Listen
+[2026-04-23 18:33:25] [INFO] Port 135 - Status: Listen
+[2026-04-23 18:33:25] [INFO] Port 58521 - Status: Listen
+[2026-04-23 18:33:25] [INFO] Port 58445 - Status: Listen
+[2026-04-23 18:33:25] [INFO] Port 51000 - Status: Listen
+[2026-04-23 18:33:25] [INFO] Port 50884 - Status: Listen
+[2026-04-23 18:33:25] [INFO] Port 49684 - Status: Listen
+[2026-04-23 18:33:25] [INFO] Port 49670 - Status: Listen
+[2026-04-23 18:33:25] [INFO] Port 49667 - Status: Listen
+[2026-04-23 18:33:25] [INFO] Port 49666 - Status: Listen
+[2026-04-23 18:33:25] [INFO] Port 49665 - Status: Listen
+[2026-04-23 18:33:25] [INFO] Port 49664 - Status: Listen
+[2026-04-23 18:33:25] [INFO] Port 33331 - Status: Listen
+[2026-04-23 18:33:25] [INFO] Port 33211 - Status: Listen
+[2026-04-23 18:33:25] [INFO] Port 17788 - Status: Listen
+[2026-04-23 18:33:25] [INFO] Port 12900 - Status: Listen
+[2026-04-23 18:33:25] [INFO] Port 9528 - Status: Listen
+[2026-04-23 18:33:25] [INFO] Port 9097 - Status: Listen
+[2026-04-23 18:33:25] [INFO] Port 7897 - Status: Listen
+[2026-04-23 18:33:25] [INFO] Port 7891 - Status: Listen
+[2026-04-23 18:33:25] [INFO] Port 7890 - Status: Listen
+[2026-04-23 18:33:25] [INFO] Port 5283 - Status: Listen
+[2026-04-23 18:33:25] [INFO] Port 5040 - Status: Listen
+[2026-04-23 18:33:25] [INFO] Port 139 - Status: Listen
+[2026-04-23 18:33:25] [INFO] Port 135 - Status: Listen
+[2026-04-23 18:33:25] [INFO] Port 80 - Status: Listen
+[2026-04-23 18:33:25] [INFO] Step 3: Evaluating unnecessary open ports
+[2026-04-23 18:33:25] [INFO] 
+[2026-04-23 18:33:25] [INFO] ==============================================
+[2026-04-23 18:33:25] [INFO] Executing Test Case SEC-004: User Account Security
+[2026-04-23 18:33:25] [INFO] ==============================================
+[2026-04-23 18:33:25] [INFO] Step 1: Listing all local user accounts
+[2026-04-23 18:33:26] [INFO] Username: Administrator, Enabled: False, LastLogon: 11/12/2024 22:28:27
+[2026-04-23 18:33:26] [INFO] Username: DefaultAccount, Enabled: False, LastLogon: 
+[2026-04-23 18:33:26] [INFO] Username: Guest, Enabled: False, LastLogon: 
+[2026-04-23 18:33:26] [INFO] Username: WDAGUtilityAccount, Enabled: False, LastLogon: 
+[2026-04-23 18:33:26] [INFO] Username: Ò“º—, Enabled: True, LastLogon: 04/23/2026 14:07:42
+[2026-04-23 18:33:26] [INFO] Step 2: Checking for disabled or expired accounts
+[2026-04-23 18:33:26] [INFO] Disabled users: 4
+[2026-04-23 18:33:26] [INFO] Step 3: Checking administrator account count and status
+[2026-04-23 18:33:26] [INFO]  - LAPTOP-GMHSGOAG\Administrator
+[2026-04-23 18:33:26] [INFO]  - LAPTOP-GMHSGOAG\Ò“º—
+[2026-04-23 18:33:26] [INFO] Step 4: Checking for weak password policies
+[2026-04-23 18:33:26] [INFO] Password policy:
+[2026-04-23 18:33:26] [INFO] «ø÷∆”√ªß‘⁄ ±º‰µΩ∆⁄÷Æ∫Û∂‡æ√±ÿ–Î◊¢œ˙?:     ¥”≤ª
+[2026-04-23 18:33:26] [INFO] √‹¬Î◊Ó∂Ã π”√∆⁄œﬁ(ÃÏ):                    0
+[2026-04-23 18:33:26] [INFO] √‹¬Î◊Ó≥§ π”√∆⁄œﬁ(ÃÏ):                    42
+[2026-04-23 18:33:26] [INFO] √‹¬Î≥§∂»◊Ó–°÷µ:                          0
+[2026-04-23 18:33:26] [INFO] ±£≥÷µƒ√‹¬Î¿˙ ∑º«¬º≥§∂»:                  None
+[2026-04-23 18:33:26] [INFO] À¯∂®„–÷µ:                                10
+[2026-04-23 18:33:26] [INFO] À¯∂®≥÷–¯ ±º‰(∑÷):                        10
+[2026-04-23 18:33:26] [INFO] À¯∂®π€≤‚¥∞ø⁄(∑÷):                        10
+[2026-04-23 18:33:26] [INFO] º∆À„ª˙Ω«…´:                              WORKSTATION
+[2026-04-23 18:33:26] [INFO] √¸¡Ó≥…π¶ÕÍ≥…°£
+[2026-04-23 18:33:26] [INFO] 
+[2026-04-23 18:33:26] [INFO] 
+[2026-04-23 18:33:26] [INFO] ==============================================
+[2026-04-23 18:33:26] [INFO] Executing Test Case SEC-005: SMB File Share Security
+[2026-04-23 18:33:26] [INFO] ==============================================
+[2026-04-23 18:33:26] [INFO] Step 1: Checking if SMB ports (139, 445) are open
+[2026-04-23 18:33:27] [INFO] Port 445 - Address: ::
+[2026-04-23 18:33:27] [INFO] Port 139 - Address: 172.20.82.78
+[2026-04-23 18:33:27] [INFO] Step 2: Listing all shared folders
+[2026-04-23 18:33:28] [INFO] Share: ADMIN$, Path: C:\Windows, Description: ‘∂≥Ãπ‹¿Ì
+[2026-04-23 18:33:28] [INFO] Share: C$, Path: C:\, Description: ƒ¨»œπ≤œÌ
+[2026-04-23 18:33:28] [INFO] Share: D$, Path: D:\, Description: ƒ¨»œπ≤œÌ
+[2026-04-23 18:33:28] [INFO] Share: IPC$, Path: , Description: ‘∂≥Ã IPC
+[2026-04-23 18:33:28] [INFO] Step 3: Checking share folder permissions
+[2026-04-23 18:33:28] [INFO]  - BUILTIN\Administrators: Full
+[2026-04-23 18:33:28] [INFO]  - BUILTIN\Backup Operators: Full
+[2026-04-23 18:33:28] [INFO]  - NT AUTHORITY\INTERACTIVE: Full
+[2026-04-23 18:33:28] [INFO]  - BUILTIN\Administrators: Full
+[2026-04-23 18:33:28] [INFO]  - BUILTIN\Backup Operators: Full
+[2026-04-23 18:33:28] [INFO]  - NT AUTHORITY\INTERACTIVE: Full
+[2026-04-23 18:33:28] [INFO]  - BUILTIN\Administrators: Full
+[2026-04-23 18:33:28] [INFO]  - BUILTIN\Backup Operators: Full
+[2026-04-23 18:33:28] [INFO]  - NT AUTHORITY\INTERACTIVE: Full
+[2026-04-23 18:33:28] [INFO]  - BUILTIN\Administrators: Full
+[2026-04-23 18:33:28] [INFO]  - BUILTIN\Backup Operators: Full
+[2026-04-23 18:33:28] [INFO]  - NT AUTHORITY\INTERACTIVE: Full
+[2026-04-23 18:33:28] [INFO] Step 4: Verifying SMB protocol version
+[2026-04-23 18:33:28] [INFO] SMB1 protocol enabled: False
+[2026-04-23 18:33:28] [INFO] SMB2 protocol enabled: True
+[2026-04-23 18:33:28] [INFO] 
+[2026-04-23 18:33:28] [INFO] ==============================================
+[2026-04-23 18:33:28] [INFO] Executing Test Case SEC-006: Automatic Update Configuration
+[2026-04-23 18:33:28] [INFO] ==============================================
+[2026-04-23 18:33:28] [INFO] Step 1: Checking Windows automatic update configuration
+[2026-04-23 18:33:28] [INFO] AUOptions: 
+[2026-04-23 18:33:28] [INFO] NoAutoUpdate: 
+[2026-04-23 18:33:28] [INFO] Step 2: Verifying update download and installation settings
+[2026-04-23 18:33:28] [INFO] Step 3: Checking for deferred updates configuration
+[2026-04-23 18:33:28] [INFO] Deferred update settings checked
+[2026-04-23 18:33:28] [INFO] 
+[2026-04-23 18:33:28] [INFO] ==============================================
+[2026-04-23 18:33:28] [INFO] Executing Test Case SEC-007: Network Connection Security
+[2026-04-23 18:33:28] [INFO] ==============================================
+[2026-04-23 18:33:28] [INFO] Step 1: Checking current network connection type
+[2026-04-23 18:33:28] [INFO] Network: CLCN_Reader, Type: Public
+[2026-04-23 18:33:28] [INFO] Step 2: Verifying DNS server configuration
+[2026-04-23 18:33:29] [INFO] Interface: ±æµÿ¡¨Ω”* 1, DNS: 
+[2026-04-23 18:33:29] [INFO] Interface: ±æµÿ¡¨Ω”* 2, DNS: 
+[2026-04-23 18:33:29] [INFO] Interface: WLAN, DNS: 114.114.114.114, 8.8.8.8
+[2026-04-23 18:33:29] [INFO] Interface: ¿∂—¿Õ¯¬Á¡¨Ω”, DNS: 
+[2026-04-23 18:33:29] [INFO] Interface: Loopback Pseudo-Interface 1, DNS: 
+[2026-04-23 18:33:29] [INFO] Step 3: Checking for suspicious network connections
+[2026-04-23 18:33:31] [INFO] Established external connections: 147
+[2026-04-23 18:33:31] [INFO] 
+[2026-04-23 18:33:31] [INFO] ==============================================
+[2026-04-23 18:33:31] [INFO] Executing Test Case SEC-008: Browser Security Settings
+[2026-04-23 18:33:31] [INFO] ==============================================
+[2026-04-23 18:33:31] [INFO] Step 1: Checking default browser settings
+[2026-04-23 18:33:31] [INFO] Default browser ProgID: ChromeHTML.7RGWLYIM5LTCEAY2EGGTYXUMUQ
+[2026-04-23 18:33:31] [INFO] Step 2: Verifying browser security update status
+[2026-04-23 18:33:31] [INFO] Internet Explorer version: 11.1882.26100.0
+[2026-04-23 18:33:31] [INFO] 
+[2026-04-23 18:33:31] [INFO] ==============================================
+[2026-04-23 18:33:31] [INFO] Executing Test Case SEC-009: System Log Audit Configuration
+[2026-04-23 18:33:31] [INFO] ==============================================
+[2026-04-23 18:33:31] [INFO] Step 1: Checking Windows Event Log service status
+[2026-04-23 18:33:31] [INFO] Windows Event Log service: Running
+[2026-04-23 18:33:31] [INFO] Step 2: Verifying log configuration
+[2026-04-23 18:35:06] [INFO] ==============================================
+[2026-04-23 18:35:06] [INFO] Starting Local Security Test
+[2026-04-23 18:35:06] [INFO] Test Time: 04/23/2026 18:35:06
+[2026-04-23 18:35:06] [INFO] ==============================================
+[2026-04-23 18:35:06] [INFO] 
+[2026-04-23 18:35:06] [INFO] ==============================================
+[2026-04-23 18:35:06] [INFO] Executing Test Case SEC-001: System Patch Update Status
+[2026-04-23 18:35:06] [INFO] ==============================================
+[2026-04-23 18:35:06] [INFO] Step 1: Checking installed hotfixes
+[2026-04-23 18:35:09] [INFO] Installed hotfixes: 4
+[2026-04-23 18:35:09] [INFO] Recent hotfixes (90 days): 4
+[2026-04-23 18:35:09] [INFO] Step 2: Checking for critical security updates
+[2026-04-23 18:35:09] [INFO] Security updates: 2
+[2026-04-23 18:35:09] [INFO] Step 3: Checking Windows Update service status
+[2026-04-23 18:35:09] [INFO] Windows Update service: Stopped
+[2026-04-23 18:35:09] [INFO] 
+[2026-04-23 18:35:09] [INFO] ==============================================
+[2026-04-23 18:35:09] [INFO] Executing Test Case SEC-002: Windows Firewall Configuration
+[2026-04-23 18:35:09] [INFO] ==============================================
+[2026-04-23 18:35:09] [INFO] Step 1: Checking Windows Firewall service
+[2026-04-23 18:35:09] [INFO] Firewall service: Running
+[2026-04-23 18:35:09] [INFO] Step 2: Checking firewall profiles
+[2026-04-23 18:35:09] [INFO] Firewall profiles checked
+[2026-04-23 18:35:09] [INFO] 
+[2026-04-23 18:35:09] [INFO] ÂüüÈÖçÁΩÆÊñá‰ª?ËÆæÁΩÆ: 
+[2026-04-23 18:35:09] [INFO] ----------------------------------------------------------------------
+[2026-04-23 18:35:09] [INFO] Áä∂ÊÄ?                                 ÂêØÁî®
+[2026-04-23 18:35:09] [INFO] Èò≤ÁÅ´Â¢ôÁ≠ñÁï?                         BlockInbound,AllowOutbound
+[2026-04-23 18:35:09] [INFO] LocalFirewallRules                    N/A (‰ª?GPO Â≠òÂÇ®)
+[2026-04-23 18:35:09] [INFO] LocalConSecRules                      N/A (‰ª?GPO Â≠òÂÇ®)
+[2026-04-23 18:35:09] [INFO] InboundUserNotification               ÂêØÁî®
+[2026-04-23 18:35:09] [INFO] RemoteManagement                      Á¶ÅÁî®
+[2026-04-23 18:35:09] [INFO] UnicastResponseToMulticast            ÂêØÁî®
+[2026-04-23 18:35:09] [INFO] 
+[2026-04-23 18:35:09] [INFO] Êó•Âøó:
+[2026-04-23 18:35:09] [INFO] LogAllowedConnections                 Á¶ÅÁî®
+[2026-04-23 18:35:09] [INFO] LogDroppedConnections                 Á¶ÅÁî®
+[2026-04-23 18:35:09] [INFO] FileName                              %systemroot%\system32\LogFiles\Firewall\pfirewall.log
+[2026-04-23 18:35:09] [INFO] MaxFileSize                           4096
+[2026-04-23 18:35:09] [INFO] 
+[2026-04-23 18:35:09] [INFO] 
+[2026-04-23 18:35:09] [INFO] ‰∏ìÁî®ÈÖçÁΩÆÊñá‰ª∂ ËÆæÁΩÆ: 
+[2026-04-23 18:35:09] [INFO] ----------------------------------------------------------------------
+[2026-04-23 18:35:09] [INFO] Áä∂ÊÄ?                                 ÂêØÁî®
+[2026-04-23 18:35:09] [INFO] Èò≤ÁÅ´Â¢ôÁ≠ñÁï?                         BlockInbound,AllowOutbound
+[2026-04-23 18:35:09] [INFO] LocalFirewallRules                    N/A (‰ª?GPO Â≠òÂÇ®)
+[2026-04-23 18:35:09] [INFO] LocalConSecRules                      N/A (‰ª?GPO Â≠òÂÇ®)
+[2026-04-23 18:35:09] [INFO] InboundUserNotification               ÂêØÁî®
+[2026-04-23 18:35:09] [INFO] RemoteManagement                      Á¶ÅÁî®
+[2026-04-23 18:35:09] [INFO] UnicastResponseToMulticast            ÂêØÁî®
+[2026-04-23 18:35:09] [INFO] 
+[2026-04-23 18:35:09] [INFO] Êó•Âøó:
+[2026-04-23 18:35:09] [INFO] LogAllowedConnections                 Á¶ÅÁî®
+[2026-04-23 18:35:09] [INFO] LogDroppedConnections                 Á¶ÅÁî®
+[2026-04-23 18:35:09] [INFO] FileName                              %systemroot%\system32\LogFiles\Firewall\pfirewall.log
+[2026-04-23 18:35:09] [INFO] MaxFileSize                           4096
+[2026-04-23 18:35:09] [INFO] 
+[2026-04-23 18:35:09] [INFO] 
+[2026-04-23 18:35:09] [INFO] ÂÖ¨Áî®ÈÖçÁΩÆÊñá‰ª∂ ËÆæÁΩÆ: 
+[2026-04-23 18:35:09] [INFO] ----------------------------------------------------------------------
+[2026-04-23 18:35:09] [INFO] Áä∂ÊÄ?                                 ÂêØÁî®
+[2026-04-23 18:35:09] [INFO] Èò≤ÁÅ´Â¢ôÁ≠ñÁï?                         BlockInbound,AllowOutbound
+[2026-04-23 18:35:09] [INFO] LocalFirewallRules                    N/A (‰ª?GPO Â≠òÂÇ®)
+[2026-04-23 18:35:09] [INFO] LocalConSecRules                      N/A (‰ª?GPO Â≠òÂÇ®)
+[2026-04-23 18:35:09] [INFO] InboundUserNotification               ÂêØÁî®
+[2026-04-23 18:35:09] [INFO] RemoteManagement                      Á¶ÅÁî®
+[2026-04-23 18:35:09] [INFO] UnicastResponseToMulticast            ÂêØÁî®
+[2026-04-23 18:35:09] [INFO] 
+[2026-04-23 18:35:09] [INFO] Êó•Âøó:
+[2026-04-23 18:35:09] [INFO] LogAllowedConnections                 Á¶ÅÁî®
+[2026-04-23 18:35:09] [INFO] LogDroppedConnections                 Á¶ÅÁî®
+[2026-04-23 18:35:09] [INFO] FileName                              %systemroot%\system32\LogFiles\Firewall\pfirewall.log
+[2026-04-23 18:35:09] [INFO] MaxFileSize                           4096
+[2026-04-23 18:35:09] [INFO] 
+[2026-04-23 18:35:09] [INFO] Á°ÆÂÆö„Ä?
+[2026-04-23 18:35:09] [INFO] 
+[2026-04-23 18:35:09] [INFO] Step 3: Checking firewall rules
+[2026-04-23 18:35:10] [INFO] Inbound and outbound rules checked
+[2026-04-23 18:35:11] [INFO] 
+[2026-04-23 18:35:11] [INFO] ==============================================
+[2026-04-23 18:35:11] [INFO] Executing Test Case SEC-003: Open Ports and Services
+[2026-04-23 18:35:11] [INFO] ==============================================
+[2026-04-23 18:35:11] [INFO] Step 1: Scanning listening ports
+[2026-04-23 18:35:11] [INFO]   TCP    0.0.0.0:135            0.0.0.0:0              LISTENING       1908
+[2026-04-23 18:35:11] [INFO]   TCP    0.0.0.0:445            0.0.0.0:0              LISTENING       4
+[2026-04-23 18:35:11] [INFO]   TCP    0.0.0.0:5040           0.0.0.0:0              LISTENING       12192
+[2026-04-23 18:35:11] [INFO]   TCP    0.0.0.0:7680           0.0.0.0:0              LISTENING       12308
+[2026-04-23 18:35:11] [INFO]   TCP    0.0.0.0:49664          0.0.0.0:0              LISTENING       1684
+[2026-04-23 18:35:11] [INFO]   TCP    0.0.0.0:49665          0.0.0.0:0              LISTENING       1576
+[2026-04-23 18:35:11] [INFO]   TCP    0.0.0.0:49666          0.0.0.0:0              LISTENING       2260
+[2026-04-23 18:35:11] [INFO]   TCP    0.0.0.0:49667          0.0.0.0:0              LISTENING       3296
+[2026-04-23 18:35:11] [INFO]   TCP    0.0.0.0:49670          0.0.0.0:0              LISTENING       4640
+[2026-04-23 18:35:11] [INFO]   TCP    0.0.0.0:49684          0.0.0.0:0              LISTENING       1656
+[2026-04-23 18:35:11] [INFO]   TCP    127.0.0.1:80           0.0.0.0:0              LISTENING       5584
+[2026-04-23 18:35:11] [INFO]   TCP    127.0.0.1:5283         0.0.0.0:0              LISTENING       20492
+[2026-04-23 18:35:11] [INFO]   TCP    127.0.0.1:7890         0.0.0.0:0              LISTENING       34104
+[2026-04-23 18:35:11] [INFO]   TCP    127.0.0.1:7891         0.0.0.0:0              LISTENING       34104
+[2026-04-23 18:35:11] [INFO]   TCP    127.0.0.1:7897         0.0.0.0:0              LISTENING       34104
+[2026-04-23 18:35:11] [INFO]   TCP    127.0.0.1:9097         0.0.0.0:0              LISTENING       34104
+[2026-04-23 18:35:11] [INFO]   TCP    127.0.0.1:9528         0.0.0.0:0              LISTENING       5564
+[2026-04-23 18:35:11] [INFO]   TCP    127.0.0.1:12900        0.0.0.0:0              LISTENING       32764
+[2026-04-23 18:35:11] [INFO]   TCP    127.0.0.1:17788        0.0.0.0:0              LISTENING       38020
+[2026-04-23 18:35:11] [INFO]   TCP    127.0.0.1:33211        0.0.0.0:0              LISTENING       5180
+[2026-04-23 18:35:11] [INFO]   TCP    127.0.0.1:33331        0.0.0.0:0              LISTENING       30380
+[2026-04-23 18:35:11] [INFO]   TCP    127.0.0.1:50884        0.0.0.0:0              LISTENING       48108
+[2026-04-23 18:35:11] [INFO]   TCP    127.0.0.1:51000        0.0.0.0:0              LISTENING       36180
+[2026-04-23 18:35:11] [INFO]   TCP    127.0.0.1:58445        0.0.0.0:0              LISTENING       42684
+[2026-04-23 18:35:11] [INFO]   TCP    127.0.0.1:58521        0.0.0.0:0              LISTENING       15848
+[2026-04-23 18:35:11] [INFO]   TCP    172.20.82.78:139       0.0.0.0:0              LISTENING       4
+[2026-04-23 18:35:11] [INFO]   TCP    [::]:135               [::]:0                 LISTENING       1908
+[2026-04-23 18:35:11] [INFO]   TCP    [::]:445               [::]:0                 LISTENING       4
+[2026-04-23 18:35:11] [INFO]   TCP    [::]:7680              [::]:0                 LISTENING       12308
+[2026-04-23 18:35:11] [INFO]   TCP    [::]:49664             [::]:0                 LISTENING       1684
+[2026-04-23 18:35:11] [INFO]   TCP    [::]:49665             [::]:0                 LISTENING       1576
+[2026-04-23 18:35:11] [INFO]   TCP    [::]:49666             [::]:0                 LISTENING       2260
+[2026-04-23 18:35:11] [INFO]   TCP    [::]:49667             [::]:0                 LISTENING       3296
+[2026-04-23 18:35:11] [INFO]   TCP    [::]:49670             [::]:0                 LISTENING       4640
+[2026-04-23 18:35:11] [INFO]   TCP    [::]:49684             [::]:0                 LISTENING       1656
+[2026-04-23 18:35:11] [INFO]   TCP    [::1]:42050            [::]:0                 LISTENING       33560
+[2026-04-23 18:35:11] [INFO]   TCP    [::1]:49671            [::]:0                 LISTENING       5324
+[2026-04-23 18:35:11] [INFO]   TCP    [::1]:61197            [::]:0                 LISTENING       28736
+[2026-04-23 18:35:11] [INFO] Step 2: Identifying services for each port
+[2026-04-23 18:35:12] [INFO] Port 61197 - Status: Listen
+[2026-04-23 18:35:12] [INFO] Port 49684 - Status: Listen
+[2026-04-23 18:35:12] [INFO] Port 49671 - Status: Listen
+[2026-04-23 18:35:12] [INFO] Port 49670 - Status: Listen
+[2026-04-23 18:35:12] [INFO] Port 49667 - Status: Listen
+[2026-04-23 18:35:12] [INFO] Port 49666 - Status: Listen
+[2026-04-23 18:35:12] [INFO] Port 49665 - Status: Listen
+[2026-04-23 18:35:12] [INFO] Port 49664 - Status: Listen
+[2026-04-23 18:35:12] [INFO] Port 42050 - Status: Listen
+[2026-04-23 18:35:12] [INFO] Port 7680 - Status: Listen
+[2026-04-23 18:35:12] [INFO] Port 445 - Status: Listen
+[2026-04-23 18:35:12] [INFO] Port 135 - Status: Listen
+[2026-04-23 18:35:12] [INFO] Port 58521 - Status: Listen
+[2026-04-23 18:35:12] [INFO] Port 58445 - Status: Listen
+[2026-04-23 18:35:12] [INFO] Port 51000 - Status: Listen
+[2026-04-23 18:35:12] [INFO] Port 50884 - Status: Listen
+[2026-04-23 18:35:12] [INFO] Port 49684 - Status: Listen
+[2026-04-23 18:35:12] [INFO] Port 49670 - Status: Listen
+[2026-04-23 18:35:12] [INFO] Port 49667 - Status: Listen
+[2026-04-23 18:35:12] [INFO] Port 49666 - Status: Listen
+[2026-04-23 18:35:12] [INFO] Port 49665 - Status: Listen
+[2026-04-23 18:35:12] [INFO] Port 49664 - Status: Listen
+[2026-04-23 18:35:12] [INFO] Port 33331 - Status: Listen
+[2026-04-23 18:35:12] [INFO] Port 33211 - Status: Listen
+[2026-04-23 18:35:12] [INFO] Port 17788 - Status: Listen
+[2026-04-23 18:35:12] [INFO] Port 12900 - Status: Listen
+[2026-04-23 18:35:12] [INFO] Port 9528 - Status: Listen
+[2026-04-23 18:35:12] [INFO] Port 9097 - Status: Listen
+[2026-04-23 18:35:12] [INFO] Port 7897 - Status: Listen
+[2026-04-23 18:35:12] [INFO] Port 7891 - Status: Listen
+[2026-04-23 18:35:12] [INFO] Port 7890 - Status: Listen
+[2026-04-23 18:35:12] [INFO] Port 5283 - Status: Listen
+[2026-04-23 18:35:12] [INFO] Port 5040 - Status: Listen
+[2026-04-23 18:35:12] [INFO] Port 139 - Status: Listen
+[2026-04-23 18:35:12] [INFO] Port 135 - Status: Listen
+[2026-04-23 18:35:12] [INFO] Port 80 - Status: Listen
+[2026-04-23 18:35:12] [INFO] Step 3: Evaluating unnecessary open ports
+[2026-04-23 18:35:12] [INFO] 
+[2026-04-23 18:35:12] [INFO] ==============================================
+[2026-04-23 18:35:12] [INFO] Executing Test Case SEC-004: User Account Security
+[2026-04-23 18:35:12] [INFO] ==============================================
+[2026-04-23 18:35:12] [INFO] Step 1: Listing all local user accounts
+[2026-04-23 18:35:13] [INFO] Username: Administrator, Enabled: False, LastLogon: 11/12/2024 22:28:27
+[2026-04-23 18:35:13] [INFO] Username: DefaultAccount, Enabled: False, LastLogon: 
+[2026-04-23 18:35:13] [INFO] Username: Guest, Enabled: False, LastLogon: 
+[2026-04-23 18:35:13] [INFO] Username: WDAGUtilityAccount, Enabled: False, LastLogon: 
+[2026-04-23 18:35:13] [INFO] Username: Ò“º—, Enabled: True, LastLogon: 04/23/2026 14:07:42
+[2026-04-23 18:35:13] [INFO] Step 2: Checking for disabled or expired accounts
+[2026-04-23 18:35:13] [INFO] Disabled users: 4
+[2026-04-23 18:35:13] [INFO] Step 3: Checking administrator account count and status
+[2026-04-23 18:35:13] [INFO]  - LAPTOP-GMHSGOAG\Administrator
+[2026-04-23 18:35:13] [INFO]  - LAPTOP-GMHSGOAG\Ò“º—
+[2026-04-23 18:35:13] [INFO] Step 4: Checking for weak password policies
+[2026-04-23 18:35:13] [INFO] Password policy:
+[2026-04-23 18:35:13] [INFO] «ø÷∆”√ªß‘⁄ ±º‰µΩ∆⁄÷Æ∫Û∂‡æ√±ÿ–Î◊¢œ˙?:     ¥”≤ª
+[2026-04-23 18:35:13] [INFO] √‹¬Î◊Ó∂Ã π”√∆⁄œﬁ(ÃÏ):                    0
+[2026-04-23 18:35:13] [INFO] √‹¬Î◊Ó≥§ π”√∆⁄œﬁ(ÃÏ):                    42
+[2026-04-23 18:35:13] [INFO] √‹¬Î≥§∂»◊Ó–°÷µ:                          0
+[2026-04-23 18:35:13] [INFO] ±£≥÷µƒ√‹¬Î¿˙ ∑º«¬º≥§∂»:                  None
+[2026-04-23 18:35:13] [INFO] À¯∂®„–÷µ:                                10
+[2026-04-23 18:35:13] [INFO] À¯∂®≥÷–¯ ±º‰(∑÷):                        10
+[2026-04-23 18:35:13] [INFO] À¯∂®π€≤‚¥∞ø⁄(∑÷):                        10
+[2026-04-23 18:35:13] [INFO] º∆À„ª˙Ω«…´:                              WORKSTATION
+[2026-04-23 18:35:13] [INFO] √¸¡Ó≥…π¶ÕÍ≥…°£
+[2026-04-23 18:35:13] [INFO] 
+[2026-04-23 18:35:13] [INFO] 
+[2026-04-23 18:35:13] [INFO] ==============================================
+[2026-04-23 18:35:13] [INFO] Executing Test Case SEC-005: SMB File Share Security
+[2026-04-23 18:35:13] [INFO] ==============================================
+[2026-04-23 18:35:13] [INFO] Step 1: Checking if SMB ports (139, 445) are open
+[2026-04-23 18:35:14] [INFO] Port 445 - Address: ::
+[2026-04-23 18:35:14] [INFO] Port 139 - Address: 172.20.82.78
+[2026-04-23 18:35:14] [INFO] Step 2: Listing all shared folders
+[2026-04-23 18:35:15] [INFO] Share: ADMIN$, Path: C:\Windows, Description: ‘∂≥Ãπ‹¿Ì
+[2026-04-23 18:35:15] [INFO] Share: C$, Path: C:\, Description: ƒ¨»œπ≤œÌ
+[2026-04-23 18:35:15] [INFO] Share: D$, Path: D:\, Description: ƒ¨»œπ≤œÌ
+[2026-04-23 18:35:15] [INFO] Share: IPC$, Path: , Description: ‘∂≥Ã IPC
+[2026-04-23 18:35:15] [INFO] Step 3: Checking share folder permissions
+[2026-04-23 18:35:15] [INFO]  - BUILTIN\Administrators: Full
+[2026-04-23 18:35:15] [INFO]  - BUILTIN\Backup Operators: Full
+[2026-04-23 18:35:15] [INFO]  - NT AUTHORITY\INTERACTIVE: Full
+[2026-04-23 18:35:15] [INFO]  - BUILTIN\Administrators: Full
+[2026-04-23 18:35:15] [INFO]  - BUILTIN\Backup Operators: Full
+[2026-04-23 18:35:15] [INFO]  - NT AUTHORITY\INTERACTIVE: Full
+[2026-04-23 18:35:15] [INFO]  - BUILTIN\Administrators: Full
+[2026-04-23 18:35:15] [INFO]  - BUILTIN\Backup Operators: Full
+[2026-04-23 18:35:15] [INFO]  - NT AUTHORITY\INTERACTIVE: Full
+[2026-04-23 18:35:15] [INFO]  - BUILTIN\Administrators: Full
+[2026-04-23 18:35:15] [INFO]  - BUILTIN\Backup Operators: Full
+[2026-04-23 18:35:15] [INFO]  - NT AUTHORITY\INTERACTIVE: Full
+[2026-04-23 18:35:15] [INFO] Step 4: Verifying SMB protocol version
+[2026-04-23 18:35:15] [INFO] SMB1 protocol enabled: False
+[2026-04-23 18:35:15] [INFO] SMB2 protocol enabled: True
+[2026-04-23 18:35:15] [INFO] 
+[2026-04-23 18:35:15] [INFO] ==============================================
+[2026-04-23 18:35:15] [INFO] Executing Test Case SEC-006: Automatic Update Configuration
+[2026-04-23 18:35:15] [INFO] ==============================================
+[2026-04-23 18:35:15] [INFO] Step 1: Checking Windows automatic update configuration
+[2026-04-23 18:35:15] [INFO] AUOptions: 
+[2026-04-23 18:35:15] [INFO] NoAutoUpdate: 
+[2026-04-23 18:35:15] [INFO] Step 2: Verifying update download and installation settings
+[2026-04-23 18:35:15] [INFO] Step 3: Checking for deferred updates configuration
+[2026-04-23 18:35:15] [INFO] Deferred update settings checked
+[2026-04-23 18:35:15] [INFO] 
+[2026-04-23 18:35:15] [INFO] ==============================================
+[2026-04-23 18:35:15] [INFO] Executing Test Case SEC-007: Network Connection Security
+[2026-04-23 18:35:15] [INFO] ==============================================
+[2026-04-23 18:35:15] [INFO] Step 1: Checking current network connection type
+[2026-04-23 18:35:15] [INFO] Network: CLCN_Reader, Type: Public
+[2026-04-23 18:35:15] [INFO] Step 2: Verifying DNS server configuration
+[2026-04-23 18:35:16] [INFO] Interface: ±æµÿ¡¨Ω”* 1, DNS: 
+[2026-04-23 18:35:16] [INFO] Interface: ±æµÿ¡¨Ω”* 2, DNS: 
+[2026-04-23 18:35:16] [INFO] Interface: WLAN, DNS: 114.114.114.114, 8.8.8.8
+[2026-04-23 18:35:16] [INFO] Interface: ¿∂—¿Õ¯¬Á¡¨Ω”, DNS: 
+[2026-04-23 18:35:16] [INFO] Interface: Loopback Pseudo-Interface 1, DNS: 
+[2026-04-23 18:35:16] [INFO] Step 3: Checking for suspicious network connections
+[2026-04-23 18:35:18] [INFO] Established external connections: 138
+[2026-04-23 18:35:18] [INFO] 
+[2026-04-23 18:35:18] [INFO] ==============================================
+[2026-04-23 18:35:18] [INFO] Executing Test Case SEC-008: Browser Security Settings
+[2026-04-23 18:35:18] [INFO] ==============================================
+[2026-04-23 18:35:18] [INFO] Step 1: Checking default browser settings
+[2026-04-23 18:35:18] [INFO] Default browser ProgID: ChromeHTML.7RGWLYIM5LTCEAY2EGGTYXUMUQ
+[2026-04-23 18:35:18] [INFO] Step 2: Verifying browser security update status
+[2026-04-23 18:35:18] [INFO] Internet Explorer version: 11.1882.26100.0
+[2026-04-23 18:35:18] [INFO] 
+[2026-04-23 18:35:18] [INFO] ==============================================
+[2026-04-23 18:35:18] [INFO] Executing Test Case SEC-009: System Log Audit Configuration
+[2026-04-23 18:35:18] [INFO] ==============================================
+[2026-04-23 18:35:18] [INFO] Step 1: Checking Windows Event Log service status
+[2026-04-23 18:35:18] [INFO] Windows Event Log service: Running
+[2026-04-23 18:35:18] [INFO] Step 2: Verifying log configuration
+[2026-04-23 18:35:55] [INFO] ==============================================
+[2026-04-23 18:35:55] [INFO] Starting Local Security Test
+[2026-04-23 18:35:55] [INFO] Test Time: 04/23/2026 18:35:55
+[2026-04-23 18:35:55] [INFO] ==============================================
+[2026-04-23 18:35:55] [INFO] 
+[2026-04-23 18:35:55] [INFO] ==============================================
+[2026-04-23 18:35:55] [INFO] Executing Test Case SEC-001: System Patch Update Status
+[2026-04-23 18:35:55] [INFO] ==============================================
+[2026-04-23 18:35:55] [INFO] Step 1: Checking installed hotfixes
+[2026-04-23 18:35:58] [INFO] Installed hotfixes: 4
+[2026-04-23 18:35:58] [INFO] Recent hotfixes (90 days): 4
+[2026-04-23 18:35:58] [INFO] Step 2: Checking for critical security updates
+[2026-04-23 18:35:58] [INFO] Security updates: 2
+[2026-04-23 18:35:58] [INFO] Step 3: Checking Windows Update service status
+[2026-04-23 18:35:58] [INFO] Windows Update service: Stopped
+[2026-04-23 18:35:58] [INFO] 
+[2026-04-23 18:35:58] [INFO] ==============================================
+[2026-04-23 18:35:58] [INFO] Executing Test Case SEC-002: Windows Firewall Configuration
+[2026-04-23 18:35:58] [INFO] ==============================================
+[2026-04-23 18:35:58] [INFO] Step 1: Checking Windows Firewall service
+[2026-04-23 18:35:58] [INFO] Firewall service: Running
+[2026-04-23 18:35:58] [INFO] Step 2: Checking firewall profiles
+[2026-04-23 18:35:59] [INFO] Firewall profiles checked
+[2026-04-23 18:35:59] [INFO] 
+[2026-04-23 18:35:59] [INFO] ÂüüÈÖçÁΩÆÊñá‰ª?ËÆæÁΩÆ: 
+[2026-04-23 18:35:59] [INFO] ----------------------------------------------------------------------
+[2026-04-23 18:35:59] [INFO] Áä∂ÊÄ?                                 ÂêØÁî®
+[2026-04-23 18:35:59] [INFO] Èò≤ÁÅ´Â¢ôÁ≠ñÁï?                         BlockInbound,AllowOutbound
+[2026-04-23 18:35:59] [INFO] LocalFirewallRules                    N/A (‰ª?GPO Â≠òÂÇ®)
+[2026-04-23 18:35:59] [INFO] LocalConSecRules                      N/A (‰ª?GPO Â≠òÂÇ®)
+[2026-04-23 18:35:59] [INFO] InboundUserNotification               ÂêØÁî®
+[2026-04-23 18:35:59] [INFO] RemoteManagement                      Á¶ÅÁî®
+[2026-04-23 18:35:59] [INFO] UnicastResponseToMulticast            ÂêØÁî®
+[2026-04-23 18:35:59] [INFO] 
+[2026-04-23 18:35:59] [INFO] Êó•Âøó:
+[2026-04-23 18:35:59] [INFO] LogAllowedConnections                 Á¶ÅÁî®
+[2026-04-23 18:35:59] [INFO] LogDroppedConnections                 Á¶ÅÁî®
+[2026-04-23 18:35:59] [INFO] FileName                              %systemroot%\system32\LogFiles\Firewall\pfirewall.log
+[2026-04-23 18:35:59] [INFO] MaxFileSize                           4096
+[2026-04-23 18:35:59] [INFO] 
+[2026-04-23 18:35:59] [INFO] 
+[2026-04-23 18:35:59] [INFO] ‰∏ìÁî®ÈÖçÁΩÆÊñá‰ª∂ ËÆæÁΩÆ: 
+[2026-04-23 18:35:59] [INFO] ----------------------------------------------------------------------
+[2026-04-23 18:35:59] [INFO] Áä∂ÊÄ?                                 ÂêØÁî®
+[2026-04-23 18:35:59] [INFO] Èò≤ÁÅ´Â¢ôÁ≠ñÁï?                         BlockInbound,AllowOutbound
+[2026-04-23 18:35:59] [INFO] LocalFirewallRules                    N/A (‰ª?GPO Â≠òÂÇ®)
+[2026-04-23 18:35:59] [INFO] LocalConSecRules                      N/A (‰ª?GPO Â≠òÂÇ®)
+[2026-04-23 18:35:59] [INFO] InboundUserNotification               ÂêØÁî®
+[2026-04-23 18:35:59] [INFO] RemoteManagement                      Á¶ÅÁî®
+[2026-04-23 18:35:59] [INFO] UnicastResponseToMulticast            ÂêØÁî®
+[2026-04-23 18:35:59] [INFO] 
+[2026-04-23 18:35:59] [INFO] Êó•Âøó:
+[2026-04-23 18:35:59] [INFO] LogAllowedConnections                 Á¶ÅÁî®
+[2026-04-23 18:35:59] [INFO] LogDroppedConnections                 Á¶ÅÁî®
+[2026-04-23 18:35:59] [INFO] FileName                              %systemroot%\system32\LogFiles\Firewall\pfirewall.log
+[2026-04-23 18:35:59] [INFO] MaxFileSize                           4096
+[2026-04-23 18:35:59] [INFO] 
+[2026-04-23 18:35:59] [INFO] 
+[2026-04-23 18:35:59] [INFO] ÂÖ¨Áî®ÈÖçÁΩÆÊñá‰ª∂ ËÆæÁΩÆ: 
+[2026-04-23 18:35:59] [INFO] ----------------------------------------------------------------------
+[2026-04-23 18:35:59] [INFO] Áä∂ÊÄ?                                 ÂêØÁî®
+[2026-04-23 18:35:59] [INFO] Èò≤ÁÅ´Â¢ôÁ≠ñÁï?                         BlockInbound,AllowOutbound
+[2026-04-23 18:35:59] [INFO] LocalFirewallRules                    N/A (‰ª?GPO Â≠òÂÇ®)
+[2026-04-23 18:35:59] [INFO] LocalConSecRules                      N/A (‰ª?GPO Â≠òÂÇ®)
+[2026-04-23 18:35:59] [INFO] InboundUserNotification               ÂêØÁî®
+[2026-04-23 18:35:59] [INFO] RemoteManagement                      Á¶ÅÁî®
+[2026-04-23 18:35:59] [INFO] UnicastResponseToMulticast            ÂêØÁî®
+[2026-04-23 18:35:59] [INFO] 
+[2026-04-23 18:35:59] [INFO] Êó•Âøó:
+[2026-04-23 18:35:59] [INFO] LogAllowedConnections                 Á¶ÅÁî®
+[2026-04-23 18:35:59] [INFO] LogDroppedConnections                 Á¶ÅÁî®
+[2026-04-23 18:35:59] [INFO] FileName                              %systemroot%\system32\LogFiles\Firewall\pfirewall.log
+[2026-04-23 18:35:59] [INFO] MaxFileSize                           4096
+[2026-04-23 18:35:59] [INFO] 
+[2026-04-23 18:35:59] [INFO] Á°ÆÂÆö„Ä?
+[2026-04-23 18:35:59] [INFO] 
+[2026-04-23 18:35:59] [INFO] Step 3: Checking firewall rules
+[2026-04-23 18:35:59] [INFO] Inbound and outbound rules checked
+[2026-04-23 18:36:00] [INFO] 
+[2026-04-23 18:36:00] [INFO] ==============================================
+[2026-04-23 18:36:00] [INFO] Executing Test Case SEC-003: Open Ports and Services
+[2026-04-23 18:36:00] [INFO] ==============================================
+[2026-04-23 18:36:00] [INFO] Step 1: Scanning listening ports
+[2026-04-23 18:36:00] [INFO]   TCP    0.0.0.0:135            0.0.0.0:0              LISTENING       1908
+[2026-04-23 18:36:00] [INFO]   TCP    0.0.0.0:445            0.0.0.0:0              LISTENING       4
+[2026-04-23 18:36:00] [INFO]   TCP    0.0.0.0:5040           0.0.0.0:0              LISTENING       12192
+[2026-04-23 18:36:00] [INFO]   TCP    0.0.0.0:7680           0.0.0.0:0              LISTENING       12308
+[2026-04-23 18:36:00] [INFO]   TCP    0.0.0.0:49664          0.0.0.0:0              LISTENING       1684
+[2026-04-23 18:36:00] [INFO]   TCP    0.0.0.0:49665          0.0.0.0:0              LISTENING       1576
+[2026-04-23 18:36:00] [INFO]   TCP    0.0.0.0:49666          0.0.0.0:0              LISTENING       2260
+[2026-04-23 18:36:00] [INFO]   TCP    0.0.0.0:49667          0.0.0.0:0              LISTENING       3296
+[2026-04-23 18:36:00] [INFO]   TCP    0.0.0.0:49670          0.0.0.0:0              LISTENING       4640
+[2026-04-23 18:36:00] [INFO]   TCP    0.0.0.0:49684          0.0.0.0:0              LISTENING       1656
+[2026-04-23 18:36:00] [INFO]   TCP    127.0.0.1:80           0.0.0.0:0              LISTENING       5584
+[2026-04-23 18:36:00] [INFO]   TCP    127.0.0.1:5283         0.0.0.0:0              LISTENING       20492
+[2026-04-23 18:36:00] [INFO]   TCP    127.0.0.1:7890         0.0.0.0:0              LISTENING       34104
+[2026-04-23 18:36:00] [INFO]   TCP    127.0.0.1:7891         0.0.0.0:0              LISTENING       34104
+[2026-04-23 18:36:00] [INFO]   TCP    127.0.0.1:7897         0.0.0.0:0              LISTENING       34104
+[2026-04-23 18:36:00] [INFO]   TCP    127.0.0.1:9097         0.0.0.0:0              LISTENING       34104
+[2026-04-23 18:36:00] [INFO]   TCP    127.0.0.1:9528         0.0.0.0:0              LISTENING       5564
+[2026-04-23 18:36:00] [INFO]   TCP    127.0.0.1:12900        0.0.0.0:0              LISTENING       32764
+[2026-04-23 18:36:00] [INFO]   TCP    127.0.0.1:17788        0.0.0.0:0              LISTENING       38020
+[2026-04-23 18:36:00] [INFO]   TCP    127.0.0.1:33211        0.0.0.0:0              LISTENING       5180
+[2026-04-23 18:36:00] [INFO]   TCP    127.0.0.1:33331        0.0.0.0:0              LISTENING       30380
+[2026-04-23 18:36:00] [INFO]   TCP    127.0.0.1:50884        0.0.0.0:0              LISTENING       48108
+[2026-04-23 18:36:00] [INFO]   TCP    127.0.0.1:51000        0.0.0.0:0              LISTENING       36180
+[2026-04-23 18:36:00] [INFO]   TCP    127.0.0.1:58445        0.0.0.0:0              LISTENING       42684
+[2026-04-23 18:36:00] [INFO]   TCP    127.0.0.1:58521        0.0.0.0:0              LISTENING       15848
+[2026-04-23 18:36:00] [INFO]   TCP    172.20.82.78:139       0.0.0.0:0              LISTENING       4
+[2026-04-23 18:36:00] [INFO]   TCP    [::]:135               [::]:0                 LISTENING       1908
+[2026-04-23 18:36:00] [INFO]   TCP    [::]:445               [::]:0                 LISTENING       4
+[2026-04-23 18:36:00] [INFO]   TCP    [::]:7680              [::]:0                 LISTENING       12308
+[2026-04-23 18:36:00] [INFO]   TCP    [::]:49664             [::]:0                 LISTENING       1684
+[2026-04-23 18:36:00] [INFO]   TCP    [::]:49665             [::]:0                 LISTENING       1576
+[2026-04-23 18:36:00] [INFO]   TCP    [::]:49666             [::]:0                 LISTENING       2260
+[2026-04-23 18:36:00] [INFO]   TCP    [::]:49667             [::]:0                 LISTENING       3296
+[2026-04-23 18:36:00] [INFO]   TCP    [::]:49670             [::]:0                 LISTENING       4640
+[2026-04-23 18:36:00] [INFO]   TCP    [::]:49684             [::]:0                 LISTENING       1656
+[2026-04-23 18:36:00] [INFO]   TCP    [::1]:42050            [::]:0                 LISTENING       33560
+[2026-04-23 18:36:00] [INFO]   TCP    [::1]:49671            [::]:0                 LISTENING       5324
+[2026-04-23 18:36:00] [INFO]   TCP    [::1]:61197            [::]:0                 LISTENING       28736
+[2026-04-23 18:36:00] [INFO] Step 2: Identifying services for each port
+[2026-04-23 18:36:02] [INFO] Port 61197 - Status: Listen
+[2026-04-23 18:36:02] [INFO] Port 49684 - Status: Listen
+[2026-04-23 18:36:02] [INFO] Port 49671 - Status: Listen
+[2026-04-23 18:36:02] [INFO] Port 49670 - Status: Listen
+[2026-04-23 18:36:02] [INFO] Port 49667 - Status: Listen
+[2026-04-23 18:36:02] [INFO] Port 49666 - Status: Listen
+[2026-04-23 18:36:02] [INFO] Port 49665 - Status: Listen
+[2026-04-23 18:36:02] [INFO] Port 49664 - Status: Listen
+[2026-04-23 18:36:02] [INFO] Port 42050 - Status: Listen
+[2026-04-23 18:36:02] [INFO] Port 7680 - Status: Listen
+[2026-04-23 18:36:02] [INFO] Port 445 - Status: Listen
+[2026-04-23 18:36:02] [INFO] Port 135 - Status: Listen
+[2026-04-23 18:36:02] [INFO] Port 58521 - Status: Listen
+[2026-04-23 18:36:02] [INFO] Port 58445 - Status: Listen
+[2026-04-23 18:36:02] [INFO] Port 51000 - Status: Listen
+[2026-04-23 18:36:02] [INFO] Port 50884 - Status: Listen
+[2026-04-23 18:36:02] [INFO] Port 49684 - Status: Listen
+[2026-04-23 18:36:02] [INFO] Port 49670 - Status: Listen
+[2026-04-23 18:36:02] [INFO] Port 49667 - Status: Listen
+[2026-04-23 18:36:02] [INFO] Port 49666 - Status: Listen
+[2026-04-23 18:36:02] [INFO] Port 49665 - Status: Listen
+[2026-04-23 18:36:02] [INFO] Port 49664 - Status: Listen
+[2026-04-23 18:36:02] [INFO] Port 33331 - Status: Listen
+[2026-04-23 18:36:02] [INFO] Port 33211 - Status: Listen
+[2026-04-23 18:36:02] [INFO] Port 17788 - Status: Listen
+[2026-04-23 18:36:02] [INFO] Port 12900 - Status: Listen
+[2026-04-23 18:36:02] [INFO] Port 9528 - Status: Listen
+[2026-04-23 18:36:02] [INFO] Port 9097 - Status: Listen
+[2026-04-23 18:36:02] [INFO] Port 7897 - Status: Listen
+[2026-04-23 18:36:02] [INFO] Port 7891 - Status: Listen
+[2026-04-23 18:36:02] [INFO] Port 7890 - Status: Listen
+[2026-04-23 18:36:02] [INFO] Port 5283 - Status: Listen
+[2026-04-23 18:36:02] [INFO] Port 5040 - Status: Listen
+[2026-04-23 18:36:02] [INFO] Port 139 - Status: Listen
+[2026-04-23 18:36:02] [INFO] Port 135 - Status: Listen
+[2026-04-23 18:36:02] [INFO] Port 80 - Status: Listen
+[2026-04-23 18:36:02] [INFO] Step 3: Evaluating unnecessary open ports
+[2026-04-23 18:36:02] [INFO] 
+[2026-04-23 18:36:02] [INFO] ==============================================
+[2026-04-23 18:36:02] [INFO] Executing Test Case SEC-004: User Account Security
+[2026-04-23 18:36:02] [INFO] ==============================================
+[2026-04-23 18:36:02] [INFO] Step 1: Listing all local user accounts
+[2026-04-23 18:36:02] [INFO] Username: Administrator, Enabled: False, LastLogon: 11/12/2024 22:28:27
+[2026-04-23 18:36:02] [INFO] Username: DefaultAccount, Enabled: False, LastLogon: 
+[2026-04-23 18:36:02] [INFO] Username: Guest, Enabled: False, LastLogon: 
+[2026-04-23 18:36:02] [INFO] Username: WDAGUtilityAccount, Enabled: False, LastLogon: 
+[2026-04-23 18:36:02] [INFO] Username: Ò“º—, Enabled: True, LastLogon: 04/23/2026 14:07:42
+[2026-04-23 18:36:02] [INFO] Step 2: Checking for disabled or expired accounts
+[2026-04-23 18:36:02] [INFO] Disabled users: 4
+[2026-04-23 18:36:02] [INFO] Step 3: Checking administrator account count and status
+[2026-04-23 18:36:02] [INFO]  - LAPTOP-GMHSGOAG\Administrator
+[2026-04-23 18:36:02] [INFO]  - LAPTOP-GMHSGOAG\Ò“º—
+[2026-04-23 18:36:02] [INFO] Step 4: Checking for weak password policies
+[2026-04-23 18:36:03] [INFO] Password policy:
+[2026-04-23 18:36:03] [INFO] «ø÷∆”√ªß‘⁄ ±º‰µΩ∆⁄÷Æ∫Û∂‡æ√±ÿ–Î◊¢œ˙?:     ¥”≤ª
+[2026-04-23 18:36:03] [INFO] √‹¬Î◊Ó∂Ã π”√∆⁄œﬁ(ÃÏ):                    0
+[2026-04-23 18:36:03] [INFO] √‹¬Î◊Ó≥§ π”√∆⁄œﬁ(ÃÏ):                    42
+[2026-04-23 18:36:03] [INFO] √‹¬Î≥§∂»◊Ó–°÷µ:                          0
+[2026-04-23 18:36:03] [INFO] ±£≥÷µƒ√‹¬Î¿˙ ∑º«¬º≥§∂»:                  None
+[2026-04-23 18:36:03] [INFO] À¯∂®„–÷µ:                                10
+[2026-04-23 18:36:03] [INFO] À¯∂®≥÷–¯ ±º‰(∑÷):                        10
+[2026-04-23 18:36:03] [INFO] À¯∂®π€≤‚¥∞ø⁄(∑÷):                        10
+[2026-04-23 18:36:03] [INFO] º∆À„ª˙Ω«…´:                              WORKSTATION
+[2026-04-23 18:36:03] [INFO] √¸¡Ó≥…π¶ÕÍ≥…°£
+[2026-04-23 18:36:03] [INFO] 
+[2026-04-23 18:36:03] [INFO] 
+[2026-04-23 18:36:03] [INFO] ==============================================
+[2026-04-23 18:36:03] [INFO] Executing Test Case SEC-005: SMB File Share Security
+[2026-04-23 18:36:03] [INFO] ==============================================
+[2026-04-23 18:36:03] [INFO] Step 1: Checking if SMB ports (139, 445) are open
+[2026-04-23 18:36:04] [INFO] Port 445 - Address: ::
+[2026-04-23 18:36:04] [INFO] Port 139 - Address: 172.20.82.78
+[2026-04-23 18:36:04] [INFO] Step 2: Listing all shared folders
+[2026-04-23 18:36:05] [INFO] Share: ADMIN$, Path: C:\Windows, Description: ‘∂≥Ãπ‹¿Ì
+[2026-04-23 18:36:05] [INFO] Share: C$, Path: C:\, Description: ƒ¨»œπ≤œÌ
+[2026-04-23 18:36:05] [INFO] Share: D$, Path: D:\, Description: ƒ¨»œπ≤œÌ
+[2026-04-23 18:36:05] [INFO] Share: IPC$, Path: , Description: ‘∂≥Ã IPC
+[2026-04-23 18:36:05] [INFO] Step 3: Checking share folder permissions
+[2026-04-23 18:36:05] [INFO]  - BUILTIN\Administrators: Full
+[2026-04-23 18:36:05] [INFO]  - BUILTIN\Backup Operators: Full
+[2026-04-23 18:36:05] [INFO]  - NT AUTHORITY\INTERACTIVE: Full
+[2026-04-23 18:36:05] [INFO]  - BUILTIN\Administrators: Full
+[2026-04-23 18:36:05] [INFO]  - BUILTIN\Backup Operators: Full
+[2026-04-23 18:36:05] [INFO]  - NT AUTHORITY\INTERACTIVE: Full
+[2026-04-23 18:36:05] [INFO]  - BUILTIN\Administrators: Full
+[2026-04-23 18:36:05] [INFO]  - BUILTIN\Backup Operators: Full
+[2026-04-23 18:36:05] [INFO]  - NT AUTHORITY\INTERACTIVE: Full
+[2026-04-23 18:36:05] [INFO]  - BUILTIN\Administrators: Full
+[2026-04-23 18:36:05] [INFO]  - BUILTIN\Backup Operators: Full
+[2026-04-23 18:36:05] [INFO]  - NT AUTHORITY\INTERACTIVE: Full
+[2026-04-23 18:36:05] [INFO] Step 4: Verifying SMB protocol version
+[2026-04-23 18:36:05] [INFO] SMB1 protocol enabled: False
+[2026-04-23 18:36:05] [INFO] SMB2 protocol enabled: True
+[2026-04-23 18:36:05] [INFO] 
+[2026-04-23 18:36:05] [INFO] ==============================================
+[2026-04-23 18:36:05] [INFO] Executing Test Case SEC-006: Automatic Update Configuration
+[2026-04-23 18:36:05] [INFO] ==============================================
+[2026-04-23 18:36:05] [INFO] Step 1: Checking Windows automatic update configuration
+[2026-04-23 18:36:05] [INFO] AUOptions: 
+[2026-04-23 18:36:05] [INFO] NoAutoUpdate: 
+[2026-04-23 18:36:05] [INFO] Step 2: Verifying update download and installation settings
+[2026-04-23 18:36:05] [INFO] Step 3: Checking for deferred updates configuration
+[2026-04-23 18:36:05] [INFO] Deferred update settings checked
+[2026-04-23 18:36:05] [INFO] 
+[2026-04-23 18:36:05] [INFO] ==============================================
+[2026-04-23 18:36:05] [INFO] Executing Test Case SEC-007: Network Connection Security
+[2026-04-23 18:36:05] [INFO] ==============================================
+[2026-04-23 18:36:05] [INFO] Step 1: Checking current network connection type
+[2026-04-23 18:36:05] [INFO] Network: CLCN_Reader, Type: Public
+[2026-04-23 18:36:05] [INFO] Step 2: Verifying DNS server configuration
+[2026-04-23 18:36:06] [INFO] Interface: ±æµÿ¡¨Ω”* 1, DNS: 
+[2026-04-23 18:36:06] [INFO] Interface: ±æµÿ¡¨Ω”* 2, DNS: 
+[2026-04-23 18:36:06] [INFO] Interface: WLAN, DNS: 114.114.114.114, 8.8.8.8
+[2026-04-23 18:36:06] [INFO] Interface: ¿∂—¿Õ¯¬Á¡¨Ω”, DNS: 
+[2026-04-23 18:36:06] [INFO] Interface: Loopback Pseudo-Interface 1, DNS: 
+[2026-04-23 18:36:06] [INFO] Step 3: Checking for suspicious network connections
+[2026-04-23 18:36:07] [INFO] Established external connections: 127
+[2026-04-23 18:36:07] [INFO] 
+[2026-04-23 18:36:07] [INFO] ==============================================
+[2026-04-23 18:36:07] [INFO] Executing Test Case SEC-008: Browser Security Settings
+[2026-04-23 18:36:07] [INFO] ==============================================
+[2026-04-23 18:36:07] [INFO] Step 1: Checking default browser settings
+[2026-04-23 18:36:07] [INFO] Default browser ProgID: ChromeHTML.7RGWLYIM5LTCEAY2EGGTYXUMUQ
+[2026-04-23 18:36:07] [INFO] Step 2: Verifying browser security update status
+[2026-04-23 18:36:07] [INFO] Internet Explorer version: 11.1882.26100.0
+[2026-04-23 18:36:07] [INFO] 
+[2026-04-23 18:36:07] [INFO] ==============================================
+[2026-04-23 18:36:07] [INFO] Executing Test Case SEC-009: System Log Audit Configuration
+[2026-04-23 18:36:07] [INFO] ==============================================
+[2026-04-23 18:36:07] [INFO] Step 1: Checking Windows Event Log service status
+[2026-04-23 18:36:07] [INFO] Windows Event Log service: Running
+[2026-04-23 18:36:07] [INFO] Step 2: Verifying log configuration
+[2026-04-23 18:36:47] [INFO] ==============================================
+[2026-04-23 18:36:47] [INFO] Starting Local Security Test
+[2026-04-23 18:36:47] [INFO] Test Time: 04/23/2026 18:36:47
+[2026-04-23 18:36:47] [INFO] ==============================================
+[2026-04-23 18:36:47] [INFO] 
+[2026-04-23 18:36:47] [INFO] ==============================================
+[2026-04-23 18:36:47] [INFO] Executing Test Case SEC-001: System Patch Update Status
+[2026-04-23 18:36:47] [INFO] ==============================================
+[2026-04-23 18:36:47] [INFO] Step 1: Checking installed hotfixes
+[2026-04-23 18:36:50] [INFO] Installed hotfixes: 4
+[2026-04-23 18:36:51] [INFO] Recent hotfixes (90 days): 4
+[2026-04-23 18:36:51] [INFO] Step 2: Checking for critical security updates
+[2026-04-23 18:36:51] [INFO] Security updates: 2
+[2026-04-23 18:36:51] [INFO] Step 3: Checking Windows Update service status
+[2026-04-23 18:36:51] [INFO] Windows Update service: Stopped
+[2026-04-23 18:36:51] [INFO] 
+[2026-04-23 18:36:51] [INFO] ==============================================
+[2026-04-23 18:36:51] [INFO] Executing Test Case SEC-002: Windows Firewall Configuration
+[2026-04-23 18:36:51] [INFO] ==============================================
+[2026-04-23 18:36:51] [INFO] Step 1: Checking Windows Firewall service
+[2026-04-23 18:36:51] [INFO] Firewall service: Running
+[2026-04-23 18:36:51] [INFO] Step 2: Checking firewall profiles
+[2026-04-23 18:36:51] [INFO] Firewall profiles checked
+[2026-04-23 18:36:51] [INFO] 
+[2026-04-23 18:36:51] [INFO] ÂüüÈÖçÁΩÆÊñá‰ª?ËÆæÁΩÆ: 
+[2026-04-23 18:36:51] [INFO] ----------------------------------------------------------------------
+[2026-04-23 18:36:51] [INFO] Áä∂ÊÄ?                                 ÂêØÁî®
+[2026-04-23 18:36:51] [INFO] Èò≤ÁÅ´Â¢ôÁ≠ñÁï?                         BlockInbound,AllowOutbound
+[2026-04-23 18:36:51] [INFO] LocalFirewallRules                    N/A (‰ª?GPO Â≠òÂÇ®)
+[2026-04-23 18:36:51] [INFO] LocalConSecRules                      N/A (‰ª?GPO Â≠òÂÇ®)
+[2026-04-23 18:36:51] [INFO] InboundUserNotification               ÂêØÁî®
+[2026-04-23 18:36:51] [INFO] RemoteManagement                      Á¶ÅÁî®
+[2026-04-23 18:36:51] [INFO] UnicastResponseToMulticast            ÂêØÁî®
+[2026-04-23 18:36:51] [INFO] 
+[2026-04-23 18:36:51] [INFO] Êó•Âøó:
+[2026-04-23 18:36:51] [INFO] LogAllowedConnections                 Á¶ÅÁî®
+[2026-04-23 18:36:51] [INFO] LogDroppedConnections                 Á¶ÅÁî®
+[2026-04-23 18:36:51] [INFO] FileName                              %systemroot%\system32\LogFiles\Firewall\pfirewall.log
+[2026-04-23 18:36:51] [INFO] MaxFileSize                           4096
+[2026-04-23 18:36:51] [INFO] 
+[2026-04-23 18:36:51] [INFO] 
+[2026-04-23 18:36:51] [INFO] ‰∏ìÁî®ÈÖçÁΩÆÊñá‰ª∂ ËÆæÁΩÆ: 
+[2026-04-23 18:36:51] [INFO] ----------------------------------------------------------------------
+[2026-04-23 18:36:51] [INFO] Áä∂ÊÄ?                                 ÂêØÁî®
+[2026-04-23 18:36:51] [INFO] Èò≤ÁÅ´Â¢ôÁ≠ñÁï?                         BlockInbound,AllowOutbound
+[2026-04-23 18:36:51] [INFO] LocalFirewallRules                    N/A (‰ª?GPO Â≠òÂÇ®)
+[2026-04-23 18:36:51] [INFO] LocalConSecRules                      N/A (‰ª?GPO Â≠òÂÇ®)
+[2026-04-23 18:36:51] [INFO] InboundUserNotification               ÂêØÁî®
+[2026-04-23 18:36:51] [INFO] RemoteManagement                      Á¶ÅÁî®
+[2026-04-23 18:36:51] [INFO] UnicastResponseToMulticast            ÂêØÁî®
+[2026-04-23 18:36:51] [INFO] 
+[2026-04-23 18:36:51] [INFO] Êó•Âøó:
+[2026-04-23 18:36:51] [INFO] LogAllowedConnections                 Á¶ÅÁî®
+[2026-04-23 18:36:51] [INFO] LogDroppedConnections                 Á¶ÅÁî®
+[2026-04-23 18:36:51] [INFO] FileName                              %systemroot%\system32\LogFiles\Firewall\pfirewall.log
+[2026-04-23 18:36:51] [INFO] MaxFileSize                           4096
+[2026-04-23 18:36:51] [INFO] 
+[2026-04-23 18:36:51] [INFO] 
+[2026-04-23 18:36:51] [INFO] ÂÖ¨Áî®ÈÖçÁΩÆÊñá‰ª∂ ËÆæÁΩÆ: 
+[2026-04-23 18:36:51] [INFO] ----------------------------------------------------------------------
+[2026-04-23 18:36:51] [INFO] Áä∂ÊÄ?                                 ÂêØÁî®
+[2026-04-23 18:36:51] [INFO] Èò≤ÁÅ´Â¢ôÁ≠ñÁï?                         BlockInbound,AllowOutbound
+[2026-04-23 18:36:51] [INFO] LocalFirewallRules                    N/A (‰ª?GPO Â≠òÂÇ®)
+[2026-04-23 18:36:52] [INFO] LocalConSecRules                      N/A (‰ª?GPO Â≠òÂÇ®)
+[2026-04-23 18:36:52] [INFO] InboundUserNotification               ÂêØÁî®
+[2026-04-23 18:36:52] [INFO] RemoteManagement                      Á¶ÅÁî®
+[2026-04-23 18:36:52] [INFO] UnicastResponseToMulticast            ÂêØÁî®
+[2026-04-23 18:36:52] [INFO] 
+[2026-04-23 18:36:52] [INFO] Êó•Âøó:
+[2026-04-23 18:36:52] [INFO] LogAllowedConnections                 Á¶ÅÁî®
+[2026-04-23 18:36:52] [INFO] LogDroppedConnections                 Á¶ÅÁî®
+[2026-04-23 18:36:52] [INFO] FileName                              %systemroot%\system32\LogFiles\Firewall\pfirewall.log
+[2026-04-23 18:36:52] [INFO] MaxFileSize                           4096
+[2026-04-23 18:36:52] [INFO] 
+[2026-04-23 18:36:52] [INFO] Á°ÆÂÆö„Ä?
+[2026-04-23 18:36:52] [INFO] 
+[2026-04-23 18:36:52] [INFO] Step 3: Checking firewall rules
+[2026-04-23 18:36:54] [INFO] Inbound and outbound rules checked
+[2026-04-23 18:36:58] [INFO] 
+[2026-04-23 18:36:58] [INFO] ==============================================
+[2026-04-23 18:36:58] [INFO] Executing Test Case SEC-003: Open Ports and Services
+[2026-04-23 18:36:58] [INFO] ==============================================
+[2026-04-23 18:36:58] [INFO] Step 1: Scanning listening ports
+[2026-04-23 18:36:58] [INFO]   TCP    0.0.0.0:135            0.0.0.0:0              LISTENING       1908
+[2026-04-23 18:36:58] [INFO]   TCP    0.0.0.0:445            0.0.0.0:0              LISTENING       4
+[2026-04-23 18:36:59] [INFO]   TCP    0.0.0.0:5040           0.0.0.0:0              LISTENING       12192
+[2026-04-23 18:36:59] [INFO]   TCP    0.0.0.0:7680           0.0.0.0:0              LISTENING       12308
+[2026-04-23 18:36:59] [INFO]   TCP    0.0.0.0:49664          0.0.0.0:0              LISTENING       1684
+[2026-04-23 18:36:59] [INFO]   TCP    0.0.0.0:49665          0.0.0.0:0              LISTENING       1576
+[2026-04-23 18:36:59] [INFO]   TCP    0.0.0.0:49666          0.0.0.0:0              LISTENING       2260
+[2026-04-23 18:36:59] [INFO]   TCP    0.0.0.0:49667          0.0.0.0:0              LISTENING       3296
+[2026-04-23 18:36:59] [INFO]   TCP    0.0.0.0:49670          0.0.0.0:0              LISTENING       4640
+[2026-04-23 18:36:59] [INFO]   TCP    0.0.0.0:49684          0.0.0.0:0              LISTENING       1656
+[2026-04-23 18:36:59] [INFO]   TCP    127.0.0.1:80           0.0.0.0:0              LISTENING       5584
+[2026-04-23 18:36:59] [INFO]   TCP    127.0.0.1:5283         0.0.0.0:0              LISTENING       20492
+[2026-04-23 18:36:59] [INFO]   TCP    127.0.0.1:7890         0.0.0.0:0              LISTENING       34104
+[2026-04-23 18:36:59] [INFO]   TCP    127.0.0.1:7891         0.0.0.0:0              LISTENING       34104
+[2026-04-23 18:36:59] [INFO]   TCP    127.0.0.1:7897         0.0.0.0:0              LISTENING       34104
+[2026-04-23 18:36:59] [INFO]   TCP    127.0.0.1:9097         0.0.0.0:0              LISTENING       34104
+[2026-04-23 18:36:59] [INFO]   TCP    127.0.0.1:9528         0.0.0.0:0              LISTENING       5564
+[2026-04-23 18:36:59] [INFO]   TCP    127.0.0.1:12900        0.0.0.0:0              LISTENING       32764
+[2026-04-23 18:36:59] [INFO]   TCP    127.0.0.1:17788        0.0.0.0:0              LISTENING       38020
+[2026-04-23 18:36:59] [INFO]   TCP    127.0.0.1:33211        0.0.0.0:0              LISTENING       5180
+[2026-04-23 18:36:59] [INFO]   TCP    127.0.0.1:33331        0.0.0.0:0              LISTENING       30380
+[2026-04-23 18:36:59] [INFO]   TCP    127.0.0.1:50884        0.0.0.0:0              LISTENING       48108
+[2026-04-23 18:36:59] [INFO]   TCP    127.0.0.1:51000        0.0.0.0:0              LISTENING       36180
+[2026-04-23 18:36:59] [INFO]   TCP    127.0.0.1:58445        0.0.0.0:0              LISTENING       42684
+[2026-04-23 18:36:59] [INFO]   TCP    127.0.0.1:58521        0.0.0.0:0              LISTENING       15848
+[2026-04-23 18:36:59] [INFO]   TCP    172.20.82.78:139       0.0.0.0:0              LISTENING       4
+[2026-04-23 18:36:59] [INFO]   TCP    [::]:135               [::]:0                 LISTENING       1908
+[2026-04-23 18:36:59] [INFO]   TCP    [::]:445               [::]:0                 LISTENING       4
+[2026-04-23 18:36:59] [INFO]   TCP    [::]:7680              [::]:0                 LISTENING       12308
+[2026-04-23 18:36:59] [INFO]   TCP    [::]:49664             [::]:0                 LISTENING       1684
+[2026-04-23 18:36:59] [INFO]   TCP    [::]:49665             [::]:0                 LISTENING       1576
+[2026-04-23 18:36:59] [INFO]   TCP    [::]:49666             [::]:0                 LISTENING       2260
+[2026-04-23 18:36:59] [INFO]   TCP    [::]:49667             [::]:0                 LISTENING       3296
+[2026-04-23 18:36:59] [INFO]   TCP    [::]:49670             [::]:0                 LISTENING       4640
+[2026-04-23 18:36:59] [INFO]   TCP    [::]:49684             [::]:0                 LISTENING       1656
+[2026-04-23 18:36:59] [INFO]   TCP    [::1]:42050            [::]:0                 LISTENING       33560
+[2026-04-23 18:36:59] [INFO]   TCP    [::1]:49671            [::]:0                 LISTENING       5324
+[2026-04-23 18:36:59] [INFO]   TCP    [::1]:61197            [::]:0                 LISTENING       28736
+[2026-04-23 18:36:59] [INFO] Step 2: Identifying services for each port
+[2026-04-23 18:37:04] [INFO] Port 61197 - Status: Listen
+[2026-04-23 18:37:04] [INFO] Port 49684 - Status: Listen
+[2026-04-23 18:37:04] [INFO] Port 49671 - Status: Listen
+[2026-04-23 18:37:04] [INFO] Port 49670 - Status: Listen
+[2026-04-23 18:37:04] [INFO] Port 49667 - Status: Listen
+[2026-04-23 18:37:04] [INFO] Port 49666 - Status: Listen
+[2026-04-23 18:37:04] [INFO] Port 49665 - Status: Listen
+[2026-04-23 18:37:04] [INFO] Port 49664 - Status: Listen
+[2026-04-23 18:37:04] [INFO] Port 42050 - Status: Listen
+[2026-04-23 18:37:04] [INFO] Port 7680 - Status: Listen
+[2026-04-23 18:37:04] [INFO] Port 445 - Status: Listen
+[2026-04-23 18:37:04] [INFO] Port 135 - Status: Listen
+[2026-04-23 18:37:04] [INFO] Port 58521 - Status: Listen
+[2026-04-23 18:37:04] [INFO] Port 58445 - Status: Listen
+[2026-04-23 18:37:04] [INFO] Port 51000 - Status: Listen
+[2026-04-23 18:37:04] [INFO] Port 50884 - Status: Listen
+[2026-04-23 18:37:04] [INFO] Port 49684 - Status: Listen
+[2026-04-23 18:37:04] [INFO] Port 49670 - Status: Listen
+[2026-04-23 18:37:04] [INFO] Port 49667 - Status: Listen
+[2026-04-23 18:37:04] [INFO] Port 49666 - Status: Listen
+[2026-04-23 18:37:04] [INFO] Port 49665 - Status: Listen
+[2026-04-23 18:37:04] [INFO] Port 49664 - Status: Listen
+[2026-04-23 18:37:04] [INFO] Port 33331 - Status: Listen
+[2026-04-23 18:37:04] [INFO] Port 33211 - Status: Listen
+[2026-04-23 18:37:04] [INFO] Port 17788 - Status: Listen
+[2026-04-23 18:37:04] [INFO] Port 12900 - Status: Listen
+[2026-04-23 18:37:04] [INFO] Port 9528 - Status: Listen
+[2026-04-23 18:37:04] [INFO] Port 9097 - Status: Listen
+[2026-04-23 18:37:04] [INFO] Port 7897 - Status: Listen
+[2026-04-23 18:37:04] [INFO] Port 7891 - Status: Listen
+[2026-04-23 18:37:04] [INFO] Port 7890 - Status: Listen
+[2026-04-23 18:37:04] [INFO] Port 5283 - Status: Listen
+[2026-04-23 18:37:04] [INFO] Port 5040 - Status: Listen
+[2026-04-23 18:37:04] [INFO] Port 139 - Status: Listen
+[2026-04-23 18:37:04] [INFO] Port 135 - Status: Listen
+[2026-04-23 18:37:04] [INFO] Port 80 - Status: Listen
+[2026-04-23 18:37:04] [INFO] Step 3: Evaluating unnecessary open ports
+[2026-04-23 18:37:04] [INFO] 
+[2026-04-23 18:37:04] [INFO] ==============================================
+[2026-04-23 18:37:04] [INFO] Executing Test Case SEC-004: User Account Security
+[2026-04-23 18:37:04] [INFO] ==============================================
+[2026-04-23 18:37:04] [INFO] Step 1: Listing all local user accounts
+[2026-04-23 18:37:05] [INFO] Username: Administrator, Enabled: False, LastLogon: 11/12/2024 22:28:27
+[2026-04-23 18:37:05] [INFO] Username: DefaultAccount, Enabled: False, LastLogon: 
+[2026-04-23 18:37:05] [INFO] Username: Guest, Enabled: False, LastLogon: 
+[2026-04-23 18:37:05] [INFO] Username: WDAGUtilityAccount, Enabled: False, LastLogon: 
+[2026-04-23 18:37:05] [INFO] Username: Ò“º—, Enabled: True, LastLogon: 04/23/2026 14:07:42
+[2026-04-23 18:37:05] [INFO] Step 2: Checking for disabled or expired accounts
+[2026-04-23 18:37:05] [INFO] Disabled users: 4
+[2026-04-23 18:37:06] [INFO] Step 3: Checking administrator account count and status
+[2026-04-23 18:37:06] [INFO]  - LAPTOP-GMHSGOAG\Administrator
+[2026-04-23 18:37:06] [INFO]  - LAPTOP-GMHSGOAG\Ò“º—
+[2026-04-23 18:37:06] [INFO] Step 4: Checking for weak password policies
+[2026-04-23 18:37:06] [INFO] Password policy:
+[2026-04-23 18:37:06] [INFO] «ø÷∆”√ªß‘⁄ ±º‰µΩ∆⁄÷Æ∫Û∂‡æ√±ÿ–Î◊¢œ˙?:     ¥”≤ª
+[2026-04-23 18:37:06] [INFO] √‹¬Î◊Ó∂Ã π”√∆⁄œﬁ(ÃÏ):                    0
+[2026-04-23 18:37:06] [INFO] √‹¬Î◊Ó≥§ π”√∆⁄œﬁ(ÃÏ):                    42
+[2026-04-23 18:37:06] [INFO] √‹¬Î≥§∂»◊Ó–°÷µ:                          0
+[2026-04-23 18:37:06] [INFO] ±£≥÷µƒ√‹¬Î¿˙ ∑º«¬º≥§∂»:                  None
+[2026-04-23 18:37:06] [INFO] À¯∂®„–÷µ:                                10
+[2026-04-23 18:37:06] [INFO] À¯∂®≥÷–¯ ±º‰(∑÷):                        10
+[2026-04-23 18:37:06] [INFO] À¯∂®π€≤‚¥∞ø⁄(∑÷):                        10
+[2026-04-23 18:37:06] [INFO] º∆À„ª˙Ω«…´:                              WORKSTATION
+[2026-04-23 18:37:06] [INFO] √¸¡Ó≥…π¶ÕÍ≥…°£
+[2026-04-23 18:37:06] [INFO] 
+[2026-04-23 18:37:06] [INFO] 
+[2026-04-23 18:37:06] [INFO] ==============================================
+[2026-04-23 18:37:06] [INFO] Executing Test Case SEC-005: SMB File Share Security
+[2026-04-23 18:37:06] [INFO] ==============================================
+[2026-04-23 18:37:06] [INFO] Step 1: Checking if SMB ports (139, 445) are open
+[2026-04-23 18:37:08] [INFO] Port 445 - Address: ::
+[2026-04-23 18:37:08] [INFO] Port 139 - Address: 172.20.82.78
+[2026-04-23 18:37:08] [INFO] Step 2: Listing all shared folders
+[2026-04-23 18:37:08] [INFO] Share: ADMIN$, Path: C:\Windows, Description: ‘∂≥Ãπ‹¿Ì
+[2026-04-23 18:37:08] [INFO] Share: C$, Path: C:\, Description: ƒ¨»œπ≤œÌ
+[2026-04-23 18:37:08] [INFO] Share: D$, Path: D:\, Description: ƒ¨»œπ≤œÌ
+[2026-04-23 18:37:08] [INFO] Share: IPC$, Path: , Description: ‘∂≥Ã IPC
+[2026-04-23 18:37:08] [INFO] Step 3: Checking share folder permissions
+[2026-04-23 18:37:08] [INFO]  - BUILTIN\Administrators: Full
+[2026-04-23 18:37:08] [INFO]  - BUILTIN\Backup Operators: Full
+[2026-04-23 18:37:08] [INFO]  - NT AUTHORITY\INTERACTIVE: Full
+[2026-04-23 18:37:08] [INFO]  - BUILTIN\Administrators: Full
+[2026-04-23 18:37:08] [INFO]  - BUILTIN\Backup Operators: Full
+[2026-04-23 18:37:08] [INFO]  - NT AUTHORITY\INTERACTIVE: Full
+[2026-04-23 18:37:08] [INFO]  - BUILTIN\Administrators: Full
+[2026-04-23 18:37:08] [INFO]  - BUILTIN\Backup Operators: Full
+[2026-04-23 18:37:08] [INFO]  - NT AUTHORITY\INTERACTIVE: Full
+[2026-04-23 18:37:08] [INFO]  - BUILTIN\Administrators: Full
+[2026-04-23 18:37:08] [INFO]  - BUILTIN\Backup Operators: Full
+[2026-04-23 18:37:08] [INFO]  - NT AUTHORITY\INTERACTIVE: Full
+[2026-04-23 18:37:08] [INFO] Step 4: Verifying SMB protocol version
+[2026-04-23 18:37:08] [INFO] SMB1 protocol enabled: False
+[2026-04-23 18:37:08] [INFO] SMB2 protocol enabled: True
+[2026-04-23 18:37:09] [INFO] 
+[2026-04-23 18:37:09] [INFO] ==============================================
+[2026-04-23 18:37:09] [INFO] Executing Test Case SEC-006: Automatic Update Configuration
+[2026-04-23 18:37:09] [INFO] ==============================================
+[2026-04-23 18:37:09] [INFO] Step 1: Checking Windows automatic update configuration
+[2026-04-23 18:37:09] [INFO] AUOptions: 
+[2026-04-23 18:37:09] [INFO] NoAutoUpdate: 
+[2026-04-23 18:37:09] [INFO] Step 2: Verifying update download and installation settings
+[2026-04-23 18:37:09] [INFO] Step 3: Checking for deferred updates configuration
+[2026-04-23 18:37:09] [INFO] Deferred update settings checked
+[2026-04-23 18:37:09] [INFO] 
+[2026-04-23 18:37:09] [INFO] ==============================================
+[2026-04-23 18:37:09] [INFO] Executing Test Case SEC-007: Network Connection Security
+[2026-04-23 18:37:09] [INFO] ==============================================
+[2026-04-23 18:37:09] [INFO] Step 1: Checking current network connection type
+[2026-04-23 18:37:09] [INFO] Network: CLCN_Reader, Type: Public
+[2026-04-23 18:37:09] [INFO] Step 2: Verifying DNS server configuration
+[2026-04-23 18:37:09] [INFO] Interface: ±æµÿ¡¨Ω”* 1, DNS: 
+[2026-04-23 18:37:09] [INFO] Interface: ±æµÿ¡¨Ω”* 2, DNS: 
+[2026-04-23 18:37:09] [INFO] Interface: WLAN, DNS: 114.114.114.114, 8.8.8.8
+[2026-04-23 18:37:09] [INFO] Interface: ¿∂—¿Õ¯¬Á¡¨Ω”, DNS: 
+[2026-04-23 18:37:09] [INFO] Interface: Loopback Pseudo-Interface 1, DNS: 
+[2026-04-23 18:37:09] [INFO] Step 3: Checking for suspicious network connections
+[2026-04-23 18:37:11] [INFO] Established external connections: 148
+[2026-04-23 18:37:11] [INFO] 
+[2026-04-23 18:37:11] [INFO] ==============================================
+[2026-04-23 18:37:11] [INFO] Executing Test Case SEC-008: Browser Security Settings
+[2026-04-23 18:37:11] [INFO] ==============================================
+[2026-04-23 18:37:11] [INFO] Step 1: Checking default browser settings
+[2026-04-23 18:37:11] [INFO] Default browser ProgID: ChromeHTML.7RGWLYIM5LTCEAY2EGGTYXUMUQ
+[2026-04-23 18:37:11] [INFO] Step 2: Verifying browser security update status
+[2026-04-23 18:37:11] [INFO] Internet Explorer version: 11.1882.26100.0
+[2026-04-23 18:37:11] [INFO] 
+[2026-04-23 18:37:11] [INFO] ==============================================
+[2026-04-23 18:37:11] [INFO] Executing Test Case SEC-009: System Log Audit Configuration
+[2026-04-23 18:37:11] [INFO] ==============================================
+[2026-04-23 18:37:11] [INFO] Step 1: Checking Windows Event Log service status
+[2026-04-23 18:37:11] [INFO] Windows Event Log service: Running
+[2026-04-23 18:37:11] [INFO] Step 2: Verifying log configuration
+[2026-04-23 18:37:12] [INFO] Total event logs configured: 408
+[2026-04-23 18:37:12] [INFO] 
+[2026-04-23 18:37:12] [INFO] ==============================================
+[2026-04-23 18:37:12] [INFO] Executing Test Case SEC-010: Virtualization-Based Security (VBS)
+[2026-04-23 18:37:12] [INFO] ==============================================
+[2026-04-23 18:37:12] [INFO] Step 1: Checking VBS settings
+[2026-04-23 18:37:12] [INFO] EnableVirtualizationBasedSecurity: 1
+[2026-04-23 18:37:12] [INFO] Step 2: Verifying HVCI status
+[2026-04-23 18:37:12] [INFO] HVCI Enabled: 1
+[2026-04-23 18:37:12] [INFO] 
+[2026-04-23 18:37:12] [INFO] ==============================================
+[2026-04-23 18:37:12] [INFO] Test Execution Complete
+[2026-04-23 18:37:12] [INFO] ==============================================
+[2026-04-23 18:37:12] [INFO] Test Summary:
+[2026-04-23 18:37:12] [INFO]   Total: 10
+[2026-04-23 18:37:12] [INFO]   Passed: 8
+[2026-04-23 18:37:12] [INFO]   Failed: 0
+[2026-04-23 18:37:12] [INFO]   Warning: 2
+[2026-04-23 18:37:12] [INFO]   Error: 0
+[2026-04-23 18:37:12] [INFO] ==============================================
+[2026-04-23 18:37:12] [INFO] Test results saved to: D:\AI\solo_coder\2985\test_results.json
+[2026-04-23 18:37:12] [INFO] Execution log saved to: D:\AI\solo_coder\2985\test_execution.log
